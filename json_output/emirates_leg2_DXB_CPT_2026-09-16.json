@@ -1,0 +1,2807 @@
+{
+  "search_metadata": {
+    "id": "6a4514f01de064e4f32aa94a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/oOTqT6ESg4-R9zZFOXnTlw/6a4514f01de064e4f32aa94a.json",
+    "created_at": "2026-07-01 13:24:00 UTC",
+    "processed_at": "2026-07-01 13:24:00 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTA5LTE2agcIARIDRFhCcgcIARIDQ1BUQAFAAUgDYKCcAXABmAEC&tfu=EgQIAhAB",
+    "raw_html_file": "https://serpapi.com/searches/oOTqT6ESg4-R9zZFOXnTlw/6a4514f01de064e4f32aa94a.html",
+    "prettify_html_file": "https://serpapi.com/searches/oOTqT6ESg4-R9zZFOXnTlw/6a4514f01de064e4f32aa94a.prettify",
+    "total_time_taken": 4.94
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "2",
+    "departure_id": "DXB",
+    "arrival_id": "CPT",
+    "outbound_date": "2026-09-16",
+    "travel_class": 3,
+    "adults": 2,
+    "max_price": "20000",
+    "currency": "USD",
+    "show_hidden": true,
+    "deep_search": true,
+    "sort_by": "2"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:00"
+          },
+          "arrival_airport": {
+            "name": "Abeid Amani Karume International Airport",
+            "id": "ZNZ",
+            "time": "2026-09-16 08:40"
+          },
+          "duration": 340,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Tanzania",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TC.png",
+          "travel_class": "Business Class",
+          "flight_number": "TC 415",
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1142 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Abeid Amani Karume International Airport",
+            "id": "ZNZ",
+            "time": "2026-09-16 09:30"
+          },
+          "arrival_airport": {
+            "name": "Julius Nyerere International Airport",
+            "id": "DAR",
+            "time": "2026-09-16 10:00"
+          },
+          "duration": 30,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Tanzania",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TC.png",
+          "travel_class": "Business Class",
+          "flight_number": "TC 415",
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 93 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Julius Nyerere International Airport",
+            "id": "DAR",
+            "time": "2026-09-17 10:20"
+          },
+          "arrival_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-17 12:20"
+          },
+          "duration": 180,
+          "airplane": "Boeing 737",
+          "airline": "Air Tanzania",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TC.png",
+          "travel_class": "Business Class",
+          "flight_number": "TC 217",
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 517 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-17 13:20"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 16:20"
+          },
+          "duration": 180,
+          "airplane": "Boeing 737",
+          "airline": "Air Tanzania",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TC.png",
+          "travel_class": "Business Class",
+          "flight_number": "TC 217",
+          "extensions": [
+            "Extra reclining seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 514 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 50,
+          "name": "Abeid Amani Karume International Airport",
+          "id": "ZNZ"
+        },
+        {
+          "duration": 1460,
+          "name": "Julius Nyerere International Airport",
+          "id": "DAR",
+          "overnight": true
+        },
+        {
+          "duration": 60,
+          "name": "Victoria Falls International Airport (VFA)",
+          "id": "VFA"
+        }
+      ],
+      "total_duration": 2300,
+      "carbon_emissions": {
+        "this_flight": 2268000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -42
+      },
+      "price": 3058,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TC.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaGRVUXpReE5YeFVRelF4Tlh4VVF6SXhOM3hVUXpJeE54b0xDUHJVRWhBQ0dnTlZVMFE0SEhENjFCST0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJaTloiLG51bGwsIlRDIiwiNDE1Il0sWyJaTloiLCIyMDI2LTA5LTE2IiwiREFSIixudWxsLCJUQyIsIjQxNSJdLFsiREFSIiwiMjAyNi0wOS0xNyIsIlZGQSIsbnVsbCwiVEMiLCIyMTciXSxbIlZGQSIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlRDIiwiMjE3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 00:55"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 05:10"
+          },
+          "duration": 315,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 311",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1028 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 17:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 22:10"
+          },
+          "duration": 345,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 784",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1091 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 735,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        }
+      ],
+      "total_duration": 1395,
+      "carbon_emissions": {
+        "this_flight": 2120000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -46
+      },
+      "price": 4572,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RMVVRNeE1YeExVVGM0TkJvTENON3pHeEFDR2dOVlUwUTRISERlOHhzPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIk5CTyIsbnVsbCwiS1EiLCIzMTEiXSxbIk5CTyIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 06:45"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 11:00"
+          },
+          "duration": 315,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 305",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1028 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 17:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 22:10"
+          },
+          "duration": 345,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 784",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1091 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 385,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        }
+      ],
+      "total_duration": 1045,
+      "carbon_emissions": {
+        "this_flight": 2120000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -46
+      },
+      "price": 4572,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RMVVRNd05YeExVVGM0TkJvTENON3pHeEFDR2dOVlUwUTRISERlOHhzPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIk5CTyIsbnVsbCwiS1EiLCIzMDUiXSxbIk5CTyIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:30"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-16 08:25"
+          },
+          "duration": 295,
+          "airplane": "Airbus A321 (Sharklets)",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 759",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 855 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-17 01:45"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 11:50"
+          },
+          "duration": 665,
+          "airplane": "Airbus A350",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 44",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3831 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 1040,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 2000,
+      "carbon_emissions": {
+        "this_flight": 4688000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 20
+      },
+      "price": 4823,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3BVU3pjMU9YeFVTelEwR2dzSXViY2RFQUlhQTFWVFJEZ2NjTG0zSFE9PSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIklTVCIsbnVsbCwiVEsiLCI3NTkiXSxbIklTVCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlRLIiwiNDQiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 08:00"
+          },
+          "arrival_airport": {
+            "name": "Bahrain International Airport",
+            "id": "BAH",
+            "time": "2026-09-16 08:15"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Gulf Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/GF.png",
+          "travel_class": "Business Class",
+          "flight_number": "GF 501",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 203 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Bahrain International Airport",
+            "id": "BAH",
+            "time": "2026-09-16 09:00"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 14:25"
+          },
+          "duration": 325,
+          "airplane": "Airbus A320neo",
+          "airline": "Gulf Air",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/GF.png",
+          "travel_class": "Business Class",
+          "flight_number": "GF 707",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 878 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 17:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 22:10"
+          },
+          "duration": 345,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 784",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1091 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 45,
+          "name": "Bahrain International Airport",
+          "id": "BAH"
+        },
+        {
+          "duration": 180,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        }
+      ],
+      "total_duration": 970,
+      "carbon_emissions": {
+        "this_flight": 2174000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -44
+      },
+      "price": 5166,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZIUmpVd01YeEhSamN3TjN4TFVUYzROQm9MQ0w3REh4QUNHZ05WVTBRNEhIQyt3eDg9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiQkFIIixudWxsLCJHRiIsIjUwMSJdLFsiQkFIIiwiMjAyNi0wOS0xNiIsIk5CTyIsbnVsbCwiR0YiLCI3MDciXSxbIk5CTyIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 00:55"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 05:10"
+          },
+          "duration": 315,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 311",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1028 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 07:25"
+          },
+          "arrival_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-16 09:40"
+          },
+          "duration": 195,
+          "airplane": "Embraer 190",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 792",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 783 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-16 10:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 13:35"
+          },
+          "duration": 190,
+          "airplane": "Embraer 190",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 792",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 683 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 135,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        },
+        {
+          "duration": 45,
+          "name": "Victoria Falls International Airport (VFA)",
+          "id": "VFA"
+        }
+      ],
+      "total_duration": 880,
+      "carbon_emissions": {
+        "this_flight": 2495000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -36
+      },
+      "price": 5231,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZMVVRNeE1YeExVVGM1TW54TFVUYzVNaG9MQ01YMkh4QUNHZ05WVTBRNEhIREY5aDg9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiTkJPIixudWxsLCJLUSIsIjMxMSJdLFsiTkJPIiwiMjAyNi0wOS0xNiIsIlZGQSIsbnVsbCwiS1EiLCI3OTIiXSxbIlZGQSIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzkyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 01:20"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 05:25"
+          },
+          "duration": 305,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 717",
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2232 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 07:25"
+          },
+          "arrival_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-16 09:40"
+          },
+          "duration": 195,
+          "airplane": "Embraer 190",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 792",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 783 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Victoria Falls International Airport (VFA)",
+            "id": "VFA",
+            "time": "2026-09-16 10:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 13:35"
+          },
+          "duration": 190,
+          "airplane": "Embraer 190",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 792",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 683 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 120,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        },
+        {
+          "duration": 45,
+          "name": "Victoria Falls International Airport (VFA)",
+          "id": "VFA"
+        }
+      ],
+      "total_duration": 855,
+      "carbon_emissions": {
+        "this_flight": 3699000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -6
+      },
+      "price": 5504,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZGU3pjeE4zeExVVGM1TW54TFVUYzVNaG9MQ0tMTElSQUNHZ05WVTBRNEhIQ2l5eUU9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiTkJPIixudWxsLCJFSyIsIjcxNyJdLFsiTkJPIiwiMjAyNi0wOS0xNiIsIlZGQSIsbnVsbCwiS1EiLCI3OTIiXSxbIlZGQSIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzkyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 10:30"
+          },
+          "arrival_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 14:30"
+          },
+          "duration": 300,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 719",
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2232 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Jomo Kenyatta International Airport",
+            "id": "NBO",
+            "time": "2026-09-16 17:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 22:10"
+          },
+          "duration": 345,
+          "airplane": "Boeing 737",
+          "airline": "Kenya Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KQ.png",
+          "travel_class": "Business Class",
+          "flight_number": "KQ 784",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1091 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 175,
+          "name": "Jomo Kenyatta International Airport",
+          "id": "NBO"
+        }
+      ],
+      "total_duration": 820,
+      "carbon_emissions": {
+        "this_flight": 3324000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -15
+      },
+      "price": 5504,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjeE9YeExVVGM0TkJvTENLTExJUkFDR2dOVlUwUTRISENpeXlFPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIk5CTyIsbnVsbCwiRUsiLCI3MTkiXSxbIk5CTyIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktRIiwiNzg0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 12:20"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 14:35"
+          },
+          "duration": 135,
+          "airplane": "Embraer 190",
+          "airline": "Airlink",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/4Z.png",
+          "travel_class": "Business Class",
+          "flight_number": "4Z 923",
+          "ticket_also_sold_by": [
+            "Emirates"
+          ],
+          "extensions": [
+            "Standard recliner seat",
+            "Carbon emissions estimate: 480 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 125,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 750,
+      "carbon_emissions": {
+        "this_flight": 4075000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 4
+      },
+      "price": 6331,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YdzBXamt5TXhvTENQelJKaEFDR2dOVlUwUTRISEQ4MFNZPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIjRaIiwiOTIzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 17:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 19:55"
+          },
+          "duration": 135,
+          "airplane": "Embraer 195 E2",
+          "airline": "Airlink",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/4Z.png",
+          "travel_class": "Business Class",
+          "flight_number": "4Z 929",
+          "ticket_also_sold_by": [
+            "Emirates"
+          ],
+          "legroom": "34 in",
+          "extensions": [
+            "Average legroom (34 in)",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 395 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 445,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1070,
+      "carbon_emissions": {
+        "this_flight": 3990000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 2
+      },
+      "price": 6331,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YdzBXamt5T1JvTENQelJKaEFDR2dOVlUwUTRISEQ4MFNZPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIjRaIiwiOTI5Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 02:55"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 06:10"
+          },
+          "duration": 255,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 663",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 650 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 07:30"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 13:00"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 845",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 80,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        }
+      ],
+      "total_duration": 725,
+      "carbon_emissions": {
+        "this_flight": 2901000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -26
+      },
+      "price": 6533,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGVkRZMk0zeEZWRGcwTlJvTENMSHZKeEFDR2dOVlUwUTRISEN4N3ljPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkFERCIsbnVsbCwiRVQiLCI2NjMiXSxbIkFERCIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVUIiwiODQ1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 02:55"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 06:10"
+          },
+          "duration": 255,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 663",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 650 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 08:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 14:10"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 847",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 150,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        }
+      ],
+      "total_duration": 795,
+      "carbon_emissions": {
+        "this_flight": 2901000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -26
+      },
+      "price": 6533,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGVkRZMk0zeEZWRGcwTnhvTENMSHZKeEFDR2dOVlUwUTRISEN4N3ljPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkFERCIsbnVsbCwiRVQiLCI2NjMiXSxbIkFERCIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVUIiwiODQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:25"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 07:40"
+          },
+          "duration": 255,
+          "airplane": "Airbus A350",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 601",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1401 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 08:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 14:10"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 847",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 60,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        }
+      ],
+      "total_duration": 705,
+      "carbon_emissions": {
+        "this_flight": 3652000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -7
+      },
+      "price": 6533,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGVkRZd01YeEZWRGcwTnhvTENMSHZKeEFDR2dOVlUwUTRISEN4N3ljPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkFERCIsbnVsbCwiRVQiLCI2MDEiXSxbIkFERCIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVUIiwiODQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 15:15"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 17:30"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 347",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 300,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 925,
+      "carbon_emissions": {
+        "this_flight": 4008000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 2
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YeFRRVE0wTnhvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 16:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 18:55"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 355",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 385,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1010,
+      "carbon_emissions": {
+        "this_flight": 4008000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 2
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YeFRRVE0xTlJvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 17:30"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 19:45"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 359",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 382 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 435,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1060,
+      "carbon_emissions": {
+        "this_flight": 3977000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 2
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YeFRRVE0xT1JvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzU5Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 10:15"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 761",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3594 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 19:00"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 21:15"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 363",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 371 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 525,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1150,
+      "carbon_emissions": {
+        "this_flight": 3966000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 1
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk1YeFRRVE0yTXhvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjEiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzYzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 09:55"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 16:15"
+          },
+          "duration": 500,
+          "airplane": "Airbus A380",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 763",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3450 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 19:00"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 21:15"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 363",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 371 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 165,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 800,
+      "carbon_emissions": {
+        "this_flight": 3822000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -2
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk0zeFRRVE0yTXhvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjMiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzYzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 09:55"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 16:15"
+          },
+          "duration": 500,
+          "airplane": "Airbus A380",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 763",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3450 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 21:20"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 23:35"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 375",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 305,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 940,
+      "carbon_emissions": {
+        "this_flight": 3864000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -1
+      },
+      "price": 6587,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk0zeFRRVE0zTlJvTENQZVpLQkFDR2dOVlUwUTRISEQzbVNnPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjMiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzc1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 03:45"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 11:30"
+          },
+          "duration": 585,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 772",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4110 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 585,
+      "carbon_emissions": {
+        "this_flight": 4111000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 5
+      },
+      "price": 6636,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ1ZGU3pjM01ob0xDSjNBS0JBQ0dnTlZVMFE0SEhDZHdDZz0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVLIiwiNzcyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 09:10"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 16:40"
+          },
+          "duration": 570,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 770",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4293 kg"
+          ]
+        }
+      ],
+      "total_duration": 570,
+      "carbon_emissions": {
+        "this_flight": 4293000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 10
+      },
+      "price": 6636,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ1ZGU3pjM01Cb0xDSjNBS0JBQ0dnTlZVMFE0SEhDZHdDZz0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVLIiwiNzcwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 10:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 18:05"
+          },
+          "duration": 580,
+          "airplane": "Airbus A350",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 778",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3813 kg"
+          ]
+        }
+      ],
+      "total_duration": 580,
+      "carbon_emissions": {
+        "this_flight": 3814000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -3
+      },
+      "price": 6636,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ1ZGU3pjM09Cb0xDSjNBS0JBQ0dnTlZVMFE0SEhDZHdDZz0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIkVLIiwiNzc4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 17:35"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 21:00"
+          },
+          "duration": 265,
+          "airplane": "Boeing 777",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 603",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1915 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 23:30"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 03:55"
+          },
+          "duration": 325,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 859",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2266 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 06:05"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 08:20"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Economy",
+          "flight_number": "SA 303",
+          "ticket_also_sold_by": [
+            "Ethiopian"
+          ],
+          "legroom": "28 in",
+          "extensions": [
+            "Below average legroom (28 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 238 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 150,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        },
+        {
+          "duration": 130,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "overnight": true
+        }
+      ],
+      "total_duration": 1005,
+      "carbon_emissions": {
+        "this_flight": 4421000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 13
+      },
+      "price": 6696,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZGVkRZd00zeEZWRGcxT1h4VFFUTXdNeG9MQ0lQdktCQUNHZ05WVTBRNEhIQ0Q3eWc9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiQUREIixudWxsLCJFVCIsIjYwMyJdLFsiQUREIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRVQiLCI4NTkiXSxbIkpOQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlNBIiwiMzAzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 02:55"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 06:10"
+          },
+          "duration": 255,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 663",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 650 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 09:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 13:25"
+          },
+          "duration": 320,
+          "airplane": "Airbus A350",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 809",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2122 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 16:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 18:55"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 355",
+          "ticket_also_sold_by": [
+            "Ethiopian"
+          ],
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 175,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        },
+        {
+          "duration": 195,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1080,
+      "carbon_emissions": {
+        "this_flight": 3186000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -19
+      },
+      "price": 6702,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZGVkRZMk0zeEZWRGd3T1h4VFFUTTFOUm9MQ0tUektCQUNHZ05WVTBRNEhIQ2s4eWc9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiQUREIixudWxsLCJFVCIsIjY2MyJdLFsiQUREIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRVQiLCI4MDkiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 04:25"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 07:40"
+          },
+          "duration": 255,
+          "airplane": "Airbus A350",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 601",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1401 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 09:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 13:25"
+          },
+          "duration": 320,
+          "airplane": "Airbus A350",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 809",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2122 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 16:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 18:55"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 355",
+          "ticket_also_sold_by": [
+            "Ethiopian"
+          ],
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 85,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        },
+        {
+          "duration": 195,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 990,
+      "carbon_emissions": {
+        "this_flight": 3938000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 1
+      },
+      "price": 6702,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZGVkRZd01YeEZWRGd3T1h4VFFUTTFOUm9MQ0tUektCQUNHZ05WVTBRNEhIQ2s4eWc9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiQUREIixudWxsLCJFVCIsIjYwMSJdLFsiQUREIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRVQiLCI4MDkiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 17:35"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 21:00"
+          },
+          "duration": 265,
+          "airplane": "Boeing 777",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 603",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1915 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-17 07:30"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 13:00"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 845",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 630,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD",
+          "overnight": true
+        }
+      ],
+      "total_duration": 1285,
+      "carbon_emissions": {
+        "this_flight": 4166000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 6
+      },
+      "price": 6718,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGVkRZd00zeEZWRGcwTlJvTENJV0FLUkFDR2dOVlUwUTRISENGZ0NrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkFERCIsbnVsbCwiRVQiLCI2MDMiXSxbIkFERCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVUIiwiODQ1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 17:35"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 21:00"
+          },
+          "duration": 265,
+          "airplane": "Boeing 777",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 603",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1915 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-17 08:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 14:10"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 847",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 700,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD",
+          "overnight": true
+        }
+      ],
+      "total_duration": 1355,
+      "carbon_emissions": {
+        "this_flight": 4166000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 6
+      },
+      "price": 6718,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGVkRZd00zeEZWRGcwTnhvTENJV0FLUkFDR2dOVlUwUTRISENGZ0NrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkFERCIsbnVsbCwiRVQiLCI2MDMiXSxbIkFERCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVUIiwiODQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 02:55"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 06:10"
+          },
+          "duration": 255,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 663",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 650 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-16 09:05"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 13:25"
+          },
+          "duration": 320,
+          "airplane": "Airbus A350",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 809",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2122 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-16 15:15"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 17:30"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 347",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 175,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        },
+        {
+          "duration": 110,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 995,
+      "carbon_emissions": {
+        "this_flight": 3186000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -19
+      },
+      "price": 6723,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZGVkRZMk0zeEZWRGd3T1h4VFFUTTBOeG9MQ0thRUtSQUNHZ05WVTBRNEhIQ21oQ2s9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiQUREIixudWxsLCJFVCIsIjY2MyJdLFsiQUREIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRVQiLCI4MDkiXSxbIkpOQiIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIlNBIiwiMzQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:20"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 05:30"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 767",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3441 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 08:10"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 10:25"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 313",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 160,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 785,
+      "carbon_emissions": {
+        "this_flight": 3855000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -2
+      },
+      "price": 6827,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk4zeFRRVE14TXhvTENKSFZLUkFDR2dOVlUwUTRISENSMVNrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjciXSxbIkpOQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlNBIiwiMzEzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:20"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 05:30"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 767",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3441 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 09:30"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 11:45"
+          },
+          "duration": 135,
+          "airplane": "Canadair RJ 100",
+          "airline": "CemAir Pty",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/5Z.png",
+          "travel_class": "Business Class",
+          "flight_number": "5Z 834",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Carbon emissions estimate: 609 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 240,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 865,
+      "carbon_emissions": {
+        "this_flight": 4052000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 3
+      },
+      "price": 6827,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk4zdzFXamd6TkJvTENKSFZLUkFDR2dOVlUwUTRISENSMVNrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjciXSxbIkpOQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIjVaIiwiODM0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:20"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 05:30"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 767",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3441 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 11:10"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 13:25"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 327",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Carbon emissions estimate: 382 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 340,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 965,
+      "carbon_emissions": {
+        "this_flight": 3825000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -2
+      },
+      "price": 6827,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk4zeFRRVE15TnhvTENKSFZLUkFDR2dOVlUwUTRISENSMVNrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjciXSxbIkpOQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlNBIiwiMzI3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:20"
+          },
+          "arrival_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 05:30"
+          },
+          "duration": 490,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 767",
+          "ticket_also_sold_by": [
+            "South African"
+          ],
+          "extensions": [
+            "Angled flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3441 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "O.R. Tambo International Airport",
+            "id": "JNB",
+            "time": "2026-09-17 14:30"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 16:45"
+          },
+          "duration": 135,
+          "airplane": "Airbus A320",
+          "airline": "South African",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/SA.png",
+          "travel_class": "Business Class",
+          "flight_number": "SA 343",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 413 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 540,
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB"
+        }
+      ],
+      "total_duration": 1165,
+      "carbon_emissions": {
+        "this_flight": 3855000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -2
+      },
+      "price": 6827,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZ3RGU3pjMk4zeFRRVE0wTXhvTENKSFZLUkFDR2dOVlUwUTRISENSMVNrPSIsW1siRFhCIiwiMjAyNi0wOS0xNiIsIkpOQiIsbnVsbCwiRUsiLCI3NjciXSxbIkpOQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlNBIiwiMzQzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:00"
+          },
+          "arrival_airport": {
+            "name": "King Khalid International Airport",
+            "id": "RUH",
+            "time": "2026-09-16 23:55"
+          },
+          "duration": 115,
+          "airplane": "Airbus A320neo",
+          "airline": "Flynas",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/XY.png",
+          "travel_class": "Business Class",
+          "flight_number": "XY 210",
+          "ticket_also_sold_by": [
+            "Ethiopian"
+          ],
+          "extensions": [
+            "Carbon emissions estimate: 257 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "King Khalid International Airport",
+            "id": "RUH",
+            "time": "2026-09-17 03:40"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-17 07:05"
+          },
+          "duration": 205,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 413",
+          "extensions": [
+            "Extra reclining seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 509 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-17 08:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 14:10"
+          },
+          "duration": 390,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 847",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2251 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 225,
+          "name": "King Khalid International Airport",
+          "id": "RUH",
+          "overnight": true
+        },
+        {
+          "duration": 95,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        }
+      ],
+      "total_duration": 1030,
+      "carbon_emissions": {
+        "this_flight": 3018000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": -23
+      },
+      "price": 7312,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFaEZZV1RJeE1IeEZWRFF4TTN4RlZEZzBOeG9MQ09iUExCQUNHZ05WVTBRNEhIRG16eXc9IixbWyJEWEIiLCIyMDI2LTA5LTE2IiwiUlVIIixudWxsLCJYWSIsIjIxMCJdLFsiUlVIIiwiMjAyNi0wOS0xNyIsIkFERCIsbnVsbCwiRVQiLCI0MTMiXSxbIkFERCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVUIiwiODQ3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 05:50"
+          },
+          "arrival_airport": {
+            "name": "Hamad International Airport",
+            "id": "DOH",
+            "time": "2026-09-16 06:05"
+          },
+          "duration": 75,
+          "airplane": "Boeing 777",
+          "airline": "Qatar Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+          "travel_class": "Business Class",
+          "flight_number": "QR 1003",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 486 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Hamad International Airport",
+            "id": "DOH",
+            "time": "2026-09-16 08:40"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-16 17:30"
+          },
+          "duration": 590,
+          "airplane": "Airbus A350",
+          "airline": "Qatar Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+          "travel_class": "Business Class",
+          "flight_number": "QR 1371",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4279 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 155,
+          "name": "Hamad International Airport",
+          "id": "DOH"
+        }
+      ],
+      "total_duration": 820,
+      "carbon_emissions": {
+        "this_flight": 4766000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 22
+      },
+      "price": 7878,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZzFSVWpFd01ETjhVVkl4TXpjeEdnc0lvNG93RUFJYUExVlRSRGdjY0tPS01BPT0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJET0giLG51bGwsIlFSIiwiMTAwMyJdLFsiRE9IIiwiMjAyNi0wOS0xNiIsIkNQVCIsbnVsbCwiUVIiLCIxMzcxIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-16 23:25"
+          },
+          "arrival_airport": {
+            "name": "Hamad International Airport",
+            "id": "DOH",
+            "time": "2026-09-16 23:40"
+          },
+          "duration": 75,
+          "airplane": "Boeing 777",
+          "airline": "Qatar Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+          "travel_class": "First Class",
+          "flight_number": "QR 1019",
+          "extensions": [
+            "Individual suite",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 520 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Hamad International Airport",
+            "id": "DOH",
+            "time": "2026-09-17 01:25"
+          },
+          "arrival_airport": {
+            "name": "Cape Town International Airport",
+            "id": "CPT",
+            "time": "2026-09-17 10:15"
+          },
+          "duration": 590,
+          "airplane": "Airbus A350",
+          "airline": "Qatar Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+          "travel_class": "Business Class",
+          "flight_number": "QR 1369",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4279 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 105,
+          "name": "Hamad International Airport",
+          "id": "DOH"
+        }
+      ],
+      "total_duration": 770,
+      "carbon_emissions": {
+        "this_flight": 4800000,
+        "typical_for_this_route": 3915000,
+        "difference_percent": 23
+      },
+      "price": 9065,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+      "booking_token": "WyJDalJJU2psbU0xVTFaa2xzVTBWQlExODVWM2RDUnkwdExTMHRMUzB0TFhaMGVHVXhNa0ZCUVVGQlIzQkdSbEJGUmpkc05HMUJFZzFSVWpFd01UbDhVVkl4TXpZNUdnc0k0NmszRUFJYUExVlRSRGdjY09PcE53PT0iLFtbIkRYQiIsIjIwMjYtMDktMTYiLCJET0giLG51bGwsIlFSIiwiMTAxOSJdLFsiRE9IIiwiMjAyNi0wOS0xNyIsIkNQVCIsbnVsbCwiUVIiLCIxMzY5Il1dXQ=="
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 3058,
+    "price_level": "low",
+    "typical_price_range": [
+      3800,
+      4400
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "DXB",
+            "name": "Dubai International Airport"
+          },
+          "city": "Dubai",
+          "country": "United Arab Emirates",
+          "country_code": "AE",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRegWMQBRhDOeg2gvll8nGXsG1-OPqD2V0EvCN1Ni2Poe9hGY8CBps9mRaAyrAz8Jvsvl292aI62fq43A",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDaD8FERvoI4iorjkWbED9zAq7S3m9hD1t5vGNU5Jznr1Kl1em9SIs9c9VkujJF5_EDvC5mKyqcQ9B8PApW9tiwfzhK_pC2qvRBND2Plo"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "CPT",
+            "name": "Cape Town International Airport"
+          },
+          "city": "Cape Town",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXlRzlrZ8VCaZARkBzNaWRnqUH7X7r9SpQ3Gyfw_UrwGsi6WODphQN2wTRxD5r6YjJ8FzjNVDgahCrDw",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb5G7yH9TRYzrQIpeUnPbxZR6MHURQbeRYY3a3ua2Yg0ZOERedsiW8mbRZYlKgr3fiYAsx30sKS3cJfNo4TZffeW3OjraWijN-5DWUwBc"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,879 @@
+{
+  "search_metadata": {
+    "id": "6a4514e669819d1f34b9a97a",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/TVbL5tmgjtAUSYMVzwFWVQ/6a4514e669819d1f34b9a97a.json",
+    "created_at": "2026-07-01 13:23:50 UTC",
+    "processed_at": "2026-07-01 13:23:50 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTA5LTEzagcIARIDT1JEcgcIARIDRFhCGh4SCjIwMjYtMDktMTZqBwgBEgNEWEJyBwgBEgNDUFQaHhIKMjAyNi0wOS0yOWoHCAESA0pOQnIHCAESA09SREABQAFIA2CgnAFwAZgBAw&tfu=EgQIAhAB",
+    "raw_html_file": "https://serpapi.com/searches/TVbL5tmgjtAUSYMVzwFWVQ/6a4514e669819d1f34b9a97a.html",
+    "prettify_html_file": "https://serpapi.com/searches/TVbL5tmgjtAUSYMVzwFWVQ/6a4514e669819d1f34b9a97a.prettify",
+    "total_time_taken": 7.01
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "3",
+    "travel_class": 3,
+    "adults": 2,
+    "max_price": "20000",
+    "currency": "USD",
+    "show_hidden": true,
+    "multi_city_json": "[{\"departure_id\": \"ORD\", \"arrival_id\": \"DXB\", \"date\": \"2026-09-13\"}, {\"departure_id\": \"DXB\", \"arrival_id\": \"CPT\", \"date\": \"2026-09-16\"}, {\"departure_id\": \"JNB\", \"arrival_id\": \"ORD\", \"date\": \"2026-09-29\"}]",
+    "deep_search": true,
+    "sort_by": "2"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 09:50"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 12:35"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 504",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 14:55"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-14 11:40"
+          },
+          "duration": 765,
+          "airplane": "Airbus A380",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 242",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 6423 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 140,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 1010,
+      "carbon_emissions": {
+        "this_flight": 6702000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": 14
+      },
+      "price": 13048,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RCUXpVd05IeEZTekkwTWhvTENKYlJUeEFDR2dOVlUwUTRISENXMFU4PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDQiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJEWEIiLG51bGwsIkVLIiwiMjQyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:35"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-14 19:15"
+          },
+          "duration": 820,
+          "airplane": "Boeing 777",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 236",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 7622 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 820,
+      "carbon_emissions": {
+        "this_flight": 7623000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": 30
+      },
+      "price": 13294,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ1ZGU3pJek5ob0xDSzZSVVJBQ0dnTlZVMFE0SEhDdWtWRT0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJEWEIiLG51bGwsIkVLIiwiMjM2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:40"
+          },
+          "arrival_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 19:01"
+          },
+          "duration": 141,
+          "airplane": "Embraer 175",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 8484",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 530 kg"
+          ],
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": "Air Canada Express - Jazz"
+        },
+        {
+          "departure_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-14 10:15"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 06:30"
+          },
+          "duration": 735,
+          "airplane": "Airbus A350",
+          "airline": "Emirates",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+          "travel_class": "Business Class",
+          "flight_number": "EK 244",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4657 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 914,
+          "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+          "id": "YUL",
+          "overnight": true
+        }
+      ],
+      "total_duration": 1790,
+      "carbon_emissions": {
+        "this_flight": 5188000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -11
+      },
+      "price": 14034,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3hCUXpnME9EUjhSVXN5TkRRYUN3aSswMVVRQWhvRFZWTkVPQnh3dnROViIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllVTCIsbnVsbCwiQUMiLCI4NDg0Il0sWyJZVUwiLCIyMDI2LTA5LTE0IiwiRFhCIixudWxsLCJFSyIsIjI0NCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:00"
+          },
+          "arrival_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-14 15:30"
+          },
+          "duration": 690,
+          "airplane": "Boeing 787",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 264",
+          "extensions": [
+            "Lie flat seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 5254 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-14 16:30"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-14 20:35"
+          },
+          "duration": 185,
+          "airplane": "Airbus A321neo",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 614",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 484 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 60,
+          "name": "Queen Alia International Airport",
+          "id": "AMM"
+        }
+      ],
+      "total_duration": 935,
+      "carbon_emissions": {
+        "this_flight": 5739000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -2
+      },
+      "price": 16178,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RTU2pJMk5IeFNTall4TkJvTENJamZZaEFDR2dOVlUwUTRISENJMzJJPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkFNTSIsbnVsbCwiUkoiLCIyNjQiXSxbIkFNTSIsIjIwMjYtMDktMTQiLCJEWEIiLG51bGwsIlJKIiwiNjE0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:00"
+          },
+          "arrival_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-14 15:30"
+          },
+          "duration": 690,
+          "airplane": "Boeing 787",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 264",
+          "extensions": [
+            "Lie flat seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 5254 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-15 00:01"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 04:05"
+          },
+          "duration": 184,
+          "airplane": "Airbus A320neo",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 612",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 513 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 511,
+          "name": "Queen Alia International Airport",
+          "id": "AMM"
+        }
+      ],
+      "total_duration": 1385,
+      "carbon_emissions": {
+        "this_flight": 5769000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -1
+      },
+      "price": 16178,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RTU2pJMk5IeFNTall4TWhvTENJamZZaEFDR2dOVlUwUTRISENJMzJJPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkFNTSIsbnVsbCwiUkoiLCIyNjQiXSxbIkFNTSIsIjIwMjYtMDktMTUiLCJEWEIiLG51bGwsIlJKIiwiNjEyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:00"
+          },
+          "arrival_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-14 15:30"
+          },
+          "duration": 690,
+          "airplane": "Boeing 787",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 264",
+          "extensions": [
+            "Lie flat seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 5254 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Queen Alia International Airport",
+            "id": "AMM",
+            "time": "2026-09-15 08:15"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 12:20"
+          },
+          "duration": 185,
+          "airplane": "Airbus A321neo",
+          "airline": "Royal Jordanian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+          "travel_class": "Business Class",
+          "flight_number": "RJ 610",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 484 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 1005,
+          "name": "Queen Alia International Airport",
+          "id": "AMM",
+          "overnight": true
+        }
+      ],
+      "total_duration": 1880,
+      "carbon_emissions": {
+        "this_flight": 5739000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -2
+      },
+      "price": 16178,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/RJ.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RTU2pJMk5IeFNTall4TUJvTENJamZZaEFDR2dOVlUwUTRISENJMzJJPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkFNTSIsbnVsbCwiUkoiLCIyNjQiXSxbIkFNTSIsIjIwMjYtMDktMTUiLCJEWEIiLG51bGwsIlJKIiwiNjEwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:10"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 14:50"
+          },
+          "duration": 640,
+          "airplane": "Boeing 777",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 6",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4654 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-15 00:30"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 05:55"
+          },
+          "duration": 265,
+          "airplane": "Airbus A321neo",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 762",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 704 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 580,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 1485,
+      "carbon_emissions": {
+        "this_flight": 5359000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -8
+      },
+      "price": 18271,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ2xVU3paOFZFczNOaklhQ3dpT3dtOFFBaG9EVlZORU9CeHdqc0p2IixbWyJPUkQiLCIyMDI2LTA5LTEzIiwiSVNUIixudWxsLCJUSyIsIjYiXSxbIklTVCIsIjIwMjYtMDktMTUiLCJEWEIiLG51bGwsIlRLIiwiNzYyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 11:25"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 05:45"
+          },
+          "duration": 620,
+          "airplane": "Boeing 787",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 186",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3652 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 06:45"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-14 12:20"
+          },
+          "duration": 275,
+          "airplane": "Airbus A321neo",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 764",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 704 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 60,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 955,
+      "carbon_emissions": {
+        "this_flight": 4357000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -26
+      },
+      "price": 18318,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RVU3pFNE5ueFVTemMyTkJvTENLN21ieEFDR2dOVlUwUTRISEN1NW04PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIklTVCIsbnVsbCwiVEsiLCIxODYiXSxbIklTVCIsIjIwMjYtMDktMTQiLCJEWEIiLG51bGwsIlRLIiwiNzY0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:10"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 14:50"
+          },
+          "duration": 640,
+          "airplane": "Boeing 777",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 6",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4654 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 18:50"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 00:20"
+          },
+          "duration": 270,
+          "airplane": "Airbus A330",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 760",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1717 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 240,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 1150,
+      "carbon_emissions": {
+        "this_flight": 6372000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": 9
+      },
+      "price": 18318,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ2xVU3paOFZFczNOakFhQ3dpdTVtOFFBaG9EVlZORU9CeHdydVp2IixbWyJPUkQiLCIyMDI2LTA5LTEzIiwiSVNUIixudWxsLCJUSyIsIjYiXSxbIklTVCIsIjIwMjYtMDktMTQiLCJEWEIiLG51bGwsIlRLIiwiNzYwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:10"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 14:50"
+          },
+          "duration": 640,
+          "airplane": "Boeing 777",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 6",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4654 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 21:00"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-15 02:30"
+          },
+          "duration": 270,
+          "airplane": "Airbus A321 (Sharklets)",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 758",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 858 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 370,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 1280,
+      "carbon_emissions": {
+        "this_flight": 5513000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": -6
+      },
+      "price": 18318,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ2xVU3paOFZFczNOVGdhQ3dpdTVtOFFBaG9EVlZORU9CeHdydVp2IixbWyJPUkQiLCIyMDI2LTA5LTEzIiwiSVNUIixudWxsLCJUSyIsIjYiXSxbIklTVCIsIjIwMjYtMDktMTQiLCJEWEIiLG51bGwsIlRLIiwiNzU4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 10:15"
+          },
+          "arrival_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-14 08:00"
+          },
+          "duration": 825,
+          "airplane": "Boeing 787",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 575",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 9070 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Bole Addis Ababa International Airport",
+            "id": "ADD",
+            "time": "2026-09-14 10:30"
+          },
+          "arrival_airport": {
+            "name": "Dubai International Airport",
+            "id": "DXB",
+            "time": "2026-09-14 15:45"
+          },
+          "duration": 255,
+          "airplane": "Boeing 777",
+          "airline": "Ethiopian",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+          "travel_class": "Business Class",
+          "flight_number": "ET 602",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1918 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 150,
+          "name": "Bole Addis Ababa International Airport",
+          "id": "ADD"
+        }
+      ],
+      "total_duration": 1230,
+      "carbon_emissions": {
+        "this_flight": 10989000,
+        "typical_for_this_route": 5856000,
+        "difference_percent": 88
+      },
+      "price": 19747,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/ET.png",
+      "departure_token": "WyJDalJJVTJOb2IyaFpOSGhOVW5OQlJtcE9ZMEZDUnkwdExTMHRMUzB0TFMxdmVYcHlNa0ZCUVVGQlIzQkdSazluVDNsdVZVTkJFZ3RGVkRVM05YeEZWRFl3TWhvTENQckNlQkFDR2dOVlUwUTRISEQ2d25nPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkFERCIsbnVsbCwiRVQiLCI1NzUiXSxbIkFERCIsIjIwMjYtMDktMTQiLCJEWEIiLG51bGwsIkVUIiwiNjAyIl1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "DXB",
+            "name": "Dubai International Airport"
+          },
+          "city": "Dubai",
+          "country": "United Arab Emirates",
+          "country_code": "AE",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRegWMQBRhDOeg2gvll8nGXsG1-OPqD2V0EvCN1Ni2Poe9hGY8CBps9mRaAyrAz8Jvsvl292aI62fq43A",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDaD8FERvoI4iorjkWbED9zAq7S3m9hD1t5vGNU5Jznr1Kl1em9SIs9c9VkujJF5_EDvC5mKyqcQ9B8PApW9tiwfzhK_pC2qvRBND2Plo"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "DXB",
+            "name": "Dubai International Airport"
+          },
+          "city": "Dubai",
+          "country": "United Arab Emirates",
+          "country_code": "AE",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRegWMQBRhDOeg2gvll8nGXsG1-OPqD2V0EvCN1Ni2Poe9hGY8CBps9mRaAyrAz8Jvsvl292aI62fq43A",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDaD8FERvoI4iorjkWbED9zAq7S3m9hD1t5vGNU5Jznr1Kl1em9SIs9c9VkujJF5_EDvC5mKyqcQ9B8PApW9tiwfzhK_pC2qvRBND2Plo"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "CPT",
+            "name": "Cape Town International Airport"
+          },
+          "city": "Cape Town",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXlRzlrZ8VCaZARkBzNaWRnqUH7X7r9SpQ3Gyfw_UrwGsi6WODphQN2wTRxD5r6YjJ8FzjNVDgahCrDw",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb5G7yH9TRYzrQIpeUnPbxZR6MHURQbeRYY3a3ua2Yg0ZOERedsiW8mbRZYlKgr3fiYAsx30sKS3cJfNo4TZffeW3OjraWijN-5DWUwBc"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "JNB",
+            "name": "O.R. Tambo International Airport"
+          },
+          "city": "Johannesburg",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTep5ZfhrInqGFl0MxDzDwL4rIzW70vWlMV2hcNC8AEk2wntFXZRRUa3LjInGXAn8xcHLkZ52pm7OSPKw",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3YRDRUD4AMm1W7B6rTe3nslVmynx_x0HGBJC9wFQC1hxK8mfAtFXEsOu7mjluxwPK4NkCHR-CQfFVBOz0uYdxrTRQGQnyteSCd6B-Aw"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ]
+    }
+  ]
+}

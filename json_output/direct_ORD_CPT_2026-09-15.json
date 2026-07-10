@@ -1,0 +1,521 @@
+[
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 20:35"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-16 19:15"
+        },
+        "duration": 820,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 236",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7622 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-17 09:10"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 16:40"
+        },
+        "duration": 570,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 770",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4293 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 835,
+        "name": "Dubai International Airport",
+        "id": "DXB",
+        "overnight": true
+      }
+    ],
+    "total_duration": 2225,
+    "carbon_emissions": {
+      "this_flight": 11916000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 63
+    },
+    "price": 8183,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3RGU3pJek5ueEZTemMzTUJvTENQejRNUkFDR2dOVlUwUTRISEQ4K0RFPSIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIkRYQiIsbnVsbCwiRUsiLCIyMzYiXSxbIkRYQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVLIiwiNzcwIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 20:35"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-16 19:15"
+        },
+        "duration": 820,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 236",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7622 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-17 10:25"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 18:05"
+        },
+        "duration": 580,
+        "airplane": "Airbus A350",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 778",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3813 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 910,
+        "name": "Dubai International Airport",
+        "id": "DXB",
+        "overnight": true
+      }
+    ],
+    "total_duration": 2310,
+    "carbon_emissions": {
+      "this_flight": 11437000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 56
+    },
+    "price": 8183,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3RGU3pJek5ueEZTemMzT0JvTENQejRNUkFDR2dOVlUwUTRISEQ4K0RFPSIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIkRYQiIsbnVsbCwiRUsiLCIyMzYiXSxbIkRYQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVLIiwiNzc4Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 16:20"
+        },
+        "arrival_airport": {
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS",
+          "time": "2026-09-16 07:05"
+        },
+        "duration": 465,
+        "airplane": "Boeing 787-10",
+        "airline": "KLM",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+        "travel_class": "Business Class",
+        "flight_number": "KL 612",
+        "ticket_also_sold_by": [
+          "Delta"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2360 kg"
+        ],
+        "overnight": true,
+        "often_delayed_by_over_30_min": true
+      },
+      {
+        "departure_airport": {
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS",
+          "time": "2026-09-16 10:10"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-16 21:25"
+        },
+        "duration": 675,
+        "airplane": "Boeing 777",
+        "airline": "KLM",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+        "travel_class": "Business Class",
+        "flight_number": "KL 597",
+        "ticket_also_sold_by": [
+          "Delta"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 5240 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 185,
+        "name": "Amsterdam Airport Schiphol",
+        "id": "AMS"
+      }
+    ],
+    "total_duration": 1325,
+    "carbon_emissions": {
+      "this_flight": 7601000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 4
+    },
+    "price": 11033,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3RMVERZeE1ueExURFU1TnhvTENNU3JReEFDR2dOVlUwUTRISERFcTBNPSIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIkFNUyIsbnVsbCwiS0wiLCI2MTIiXSxbIkFNUyIsIjIwMjYtMDktMTYiLCJDUFQiLG51bGwsIktMIiwiNTk3Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 20:35"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-16 19:15"
+        },
+        "duration": 820,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 236",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7622 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-17 03:45"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 11:30"
+        },
+        "duration": 585,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 772",
+        "extensions": [
+          "Angled flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4110 kg"
+        ],
+        "overnight": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 510,
+        "name": "Dubai International Airport",
+        "id": "DXB",
+        "overnight": true
+      }
+    ],
+    "total_duration": 1915,
+    "carbon_emissions": {
+      "this_flight": 11734000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 60
+    },
+    "price": 11349,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3RGU3pJek5ueEZTemMzTWhvTENMU2lSUkFDR2dOVlUwUTRISEMwb2tVPSIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIkRYQiIsbnVsbCwiRUsiLCIyMzYiXSxbIkRYQiIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIkVLIiwiNzcyIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 20:10"
+        },
+        "arrival_airport": {
+          "name": "Istanbul Airport",
+          "id": "IST",
+          "time": "2026-09-16 14:50"
+        },
+        "duration": 640,
+        "airplane": "Boeing 777",
+        "airline": "Turkish Airlines",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+        "travel_class": "Business Class",
+        "flight_number": "TK 6",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4654 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Istanbul Airport",
+          "id": "IST",
+          "time": "2026-09-17 01:45"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 11:50"
+        },
+        "duration": 665,
+        "airplane": "Airbus A350",
+        "airline": "Turkish Airlines",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+        "travel_class": "Business Class",
+        "flight_number": "TK 44",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3831 kg"
+        ],
+        "overnight": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 655,
+        "name": "Istanbul Airport",
+        "id": "IST"
+      }
+    ],
+    "total_duration": 1960,
+    "carbon_emissions": {
+      "this_flight": 8486000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 16
+    },
+    "price": 12181,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ2hVU3paOFZFczBOQm9MQ0xTc1NoQUNHZ05WVTBRNEhIQzByRW89IixbWyJPUkQiLCIyMDI2LTA5LTE1IiwiSVNUIixudWxsLCJUSyIsIjYiXSxbIklTVCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlRLIiwiNDQiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 11:25"
+        },
+        "arrival_airport": {
+          "name": "Istanbul Airport",
+          "id": "IST",
+          "time": "2026-09-16 05:45"
+        },
+        "duration": 620,
+        "airplane": "Boeing 787",
+        "airline": "Turkish Airlines",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+        "travel_class": "Business Class",
+        "flight_number": "TK 186",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3652 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Istanbul Airport",
+          "id": "IST",
+          "time": "2026-09-17 01:45"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 11:50"
+        },
+        "duration": 665,
+        "airplane": "Airbus A350",
+        "airline": "Turkish Airlines",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+        "travel_class": "Business Class",
+        "flight_number": "TK 44",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3831 kg"
+        ],
+        "overnight": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 1200,
+        "name": "Istanbul Airport",
+        "id": "IST"
+      }
+    ],
+    "total_duration": 2485,
+    "carbon_emissions": {
+      "this_flight": 7485000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 2
+    },
+    "price": 12181,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3BVU3pFNE5ueFVTelEwR2dzSXRLeEtFQUlhQTFWVFJEZ2NjTFNzU2c9PSIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIklTVCIsbnVsbCwiVEsiLCIxODYiXSxbIklTVCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlRLIiwiNDQiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-15 19:20"
+        },
+        "arrival_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-16 16:40"
+        },
+        "duration": 800,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 726",
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 5193 kg"
+        ],
+        "overnight": true,
+        "often_delayed_by_over_30_min": true
+      },
+      {
+        "departure_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-17 01:25"
+        },
+        "arrival_airport": {
+          "name": "Cape Town International Airport",
+          "id": "CPT",
+          "time": "2026-09-17 10:15"
+        },
+        "duration": 590,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 1369",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4279 kg"
+        ],
+        "overnight": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 525,
+        "name": "Hamad International Airport",
+        "id": "DOH"
+      }
+    ],
+    "total_duration": 1915,
+    "carbon_emissions": {
+      "this_flight": 9474000,
+      "typical_for_this_route": 7323000,
+      "difference_percent": 29
+    },
+    "price": 12960,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+    "booking_token": "WyJDalJJYjE4M2NtaGlTbGhtU0dkQlRDMXNVSGRDUnkwdExTMHRMUzB0TFMxNWJIUjRNVUZCUVVGQlIyODFhR2swUkVReGQwdEJFZ3hSVWpjeU5ueFJVakV6TmprYUN3akVqRThRQWhvRFZWTkVPQnh3eEl4UCIsW1siT1JEIiwiMjAyNi0wOS0xNSIsIkRPSCIsbnVsbCwiUVIiLCI3MjYiXSxbIkRPSCIsIjIwMjYtMDktMTciLCJDUFQiLG51bGwsIlFSIiwiMTM2OSJdXV0="
+  }
+]

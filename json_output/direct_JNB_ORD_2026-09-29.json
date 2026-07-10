@@ -1,0 +1,2403 @@
+[
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:20"
+        },
+        "arrival_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 06:10"
+        },
+        "duration": 650,
+        "airplane": "Airbus A340",
+        "airline": "SWISS",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+        "travel_class": "Business Class",
+        "flight_number": "LX 283",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4754 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 09:50"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 12:35"
+        },
+        "duration": 585,
+        "airplane": "Airbus A330",
+        "airline": "SWISS",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+        "travel_class": "Business Class",
+        "flight_number": "LX 6",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2334 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 220,
+        "name": "Zurich Airport",
+        "id": "ZRH"
+      }
+    ],
+    "total_duration": 1455,
+    "carbon_emissions": {
+      "this_flight": 7088000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -12
+    },
+    "price": 6751,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xNV0RJNE0zeE1XRFlhQ3dqSG1Ta1FBaG9EVlZORU9CeHd4NWtwIixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiWlJIIixudWxsLCJMWCIsIjI4MyJdLFsiWlJIIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiTFgiLCI2Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:20"
+        },
+        "arrival_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 06:10"
+        },
+        "duration": 650,
+        "airplane": "Airbus A340",
+        "airline": "SWISS",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+        "travel_class": "Business Class",
+        "flight_number": "LX 283",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4754 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 13:05"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:55"
+        },
+        "duration": 590,
+        "airplane": "Boeing 777",
+        "airline": "SWISS",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+        "travel_class": "Business Class",
+        "flight_number": "LX 8",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2605 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 415,
+        "name": "Zurich Airport",
+        "id": "ZRH"
+      }
+    ],
+    "total_duration": 1655,
+    "carbon_emissions": {
+      "this_flight": 7359000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -9
+    },
+    "price": 7171,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xNV0RJNE0zeE1XRGdhQ3dpYjRpc1FBaG9EVlZORU9CeHdtK0lyIixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiWlJIIixudWxsLCJMWCIsIjI4MyJdLFsiWlJIIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiTFgiLCI4Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 14:05"
+        },
+        "arrival_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-29 23:20"
+        },
+        "duration": 495,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 1366",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3567 kg"
+        ]
+      },
+      {
+        "departure_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-30 08:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:05"
+        },
+        "duration": 895,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 725",
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 5094 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 530,
+        "name": "Hamad International Airport",
+        "id": "DOH",
+        "overnight": true
+      }
+    ],
+    "total_duration": 1920,
+    "carbon_emissions": {
+      "this_flight": 8662000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": 7
+    },
+    "price": 7291,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hSVWpFek5qWjhVVkkzTWpVYUN3aTZ2eXdRQWhvRFZWTkVPQnh3dXI4cyIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkRPSCIsbnVsbCwiUVIiLCIxMzY2Il0sWyJET0giLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJRUiIsIjcyNSJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:20"
+        },
+        "arrival_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 06:10"
+        },
+        "duration": 650,
+        "airplane": "Airbus A340",
+        "airline": "SWISS",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+        "travel_class": "Business Class",
+        "flight_number": "LX 283",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4754 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Zurich Airport",
+          "id": "ZRH",
+          "time": "2026-09-30 09:50"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 12:55"
+        },
+        "duration": 605,
+        "airplane": "Boeing 767",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 12",
+        "ticket_also_sold_by": [
+          "SWISS"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2861 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 220,
+        "name": "Zurich Airport",
+        "id": "ZRH"
+      }
+    ],
+    "total_duration": 1475,
+    "carbon_emissions": {
+      "this_flight": 7616000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -6
+    },
+    "price": 7321,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3BNV0RJNE0zeFZRVEV5R2dzSW1kY3NFQUlhQTFWVFJEZ2NjSm5YTEE9PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIlpSSCIsbnVsbCwiTFgiLCIyODMiXSxbIlpSSCIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMTIiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:00"
+        },
+        "arrival_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 635,
+        "airplane": "Boeing 747",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 573",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4130 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 10:50"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 12:55"
+        },
+        "duration": 545,
+        "airplane": "Boeing 747",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 430",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2924 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 315,
+        "name": "Frankfurt Airport",
+        "id": "FRA"
+      }
+    ],
+    "total_duration": 1495,
+    "carbon_emissions": {
+      "this_flight": 7055000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -13
+    },
+    "price": 7333,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RNU0RVM00zeE1TRFF6TUJvTENPWGdMQkFDR2dOVlUwUTRISERsNEN3PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkZSQSIsbnVsbCwiTEgiLCI1NzMiXSxbIkZSQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkxIIiwiNDMwIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 21:15"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 07:30"
+        },
+        "duration": 675,
+        "airplane": "Airbus A380",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 54",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4420 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 09:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 12:30"
+        },
+        "duration": 525,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 87",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 135,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1335,
+    "carbon_emissions": {
+      "this_flight": 6833000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -15
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMGZFRkJPRGNhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU0Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjg3Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 21:15"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 07:30"
+        },
+        "duration": 675,
+        "airplane": "Airbus A380",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 54",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4420 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 11:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 13:50"
+        },
+        "duration": 520,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 295",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2981 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 220,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1415,
+    "carbon_emissions": {
+      "this_flight": 7402000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -8
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3BDUVRVMGZFSkJNamsxR2dzSTllNHZFQUlhQTFWVFJEZ2NjUFh1THc9PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkxIUiIsbnVsbCwiQkEiLCI1NCJdLFsiTEhSIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiQkEiLCIyOTUiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:25"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 670,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 56",
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4504 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 09:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 12:30"
+        },
+        "duration": 525,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 87",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 250,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1445,
+    "carbon_emissions": {
+      "this_flight": 6917000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -14
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMmZFRkJPRGNhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU2Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjg3Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 21:15"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 07:30"
+        },
+        "duration": 675,
+        "airplane": "Airbus A380",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 54",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4420 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 12:15"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:00"
+        },
+        "duration": 525,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 55",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 285,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1485,
+    "carbon_emissions": {
+      "this_flight": 6833000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -15
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMGZFRkJOVFVhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU0Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjU1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:25"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 670,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 56",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4504 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 11:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 13:50"
+        },
+        "duration": 520,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 295",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2981 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 335,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1525,
+    "carbon_emissions": {
+      "this_flight": 7486000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -7
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3BDUVRVMmZFSkJNamsxR2dzSTllNHZFQUlhQTFWVFJEZ2NjUFh1THc9PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkxIUiIsbnVsbCwiQkEiLCI1NiJdLFsiTEhSIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiQkEiLCIyOTUiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 21:15"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 07:30"
+        },
+        "duration": 675,
+        "airplane": "Airbus A380",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 54",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4420 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 13:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:55"
+        },
+        "duration": 525,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 299",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2981 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 340,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1540,
+    "carbon_emissions": {
+      "this_flight": 7402000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -8
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3BDUVRVMGZFSkJNams1R2dzSTllNHZFQUlhQTFWVFJEZ2NjUFh1THc9PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkxIUiIsbnVsbCwiQkEiLCI1NCJdLFsiTEhSIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiQkEiLCIyOTkiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:25"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 670,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 56",
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4504 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 12:15"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:00"
+        },
+        "duration": 525,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 55",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 400,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1595,
+    "carbon_emissions": {
+      "this_flight": 6917000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -14
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMmZFRkJOVFVhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU2Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjU1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 21:15"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 07:30"
+        },
+        "duration": 675,
+        "airplane": "Airbus A380",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 54",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4420 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 14:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 17:35"
+        },
+        "duration": 530,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 91",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 435,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1640,
+    "carbon_emissions": {
+      "this_flight": 6833000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -15
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMGZFRkJPVEVhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU0Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjkxIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:25"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 670,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 56",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4504 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 13:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:55"
+        },
+        "duration": 525,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 299",
+        "ticket_also_sold_by": [
+          "American"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2981 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 455,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1650,
+    "carbon_emissions": {
+      "this_flight": 7486000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -7
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3BDUVRVMmZFSkJNams1R2dzSTllNHZFQUlhQTFWVFJEZ2NjUFh1THc9PSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkxIUiIsbnVsbCwiQkEiLCI1NiJdLFsiTEhSIiwiMjAyNi0wOS0zMCIsIk9SRCIsbnVsbCwiQkEiLCIyOTkiXV1d"
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:25"
+        },
+        "arrival_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 670,
+        "airplane": "Boeing 777",
+        "airline": "British Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+        "travel_class": "Business Class",
+        "flight_number": "BA 56",
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4504 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Heathrow Airport",
+          "id": "LHR",
+          "time": "2026-09-30 14:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 17:35"
+        },
+        "duration": 530,
+        "airplane": "Boeing 787",
+        "airline": "American",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "travel_class": "Business Class",
+        "flight_number": "AA 91",
+        "ticket_also_sold_by": [
+          "British Airways"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2412 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 550,
+        "name": "Heathrow Airport",
+        "id": "LHR"
+      }
+    ],
+    "total_duration": 1750,
+    "carbon_emissions": {
+      "this_flight": 6917000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -14
+    },
+    "price": 7843,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ2xDUVRVMmZFRkJPVEVhQ3dqMTdpOFFBaG9EVlZORU9CeHc5ZTR2IixbWyJKTkIiLCIyMDI2LTA5LTI5IiwiTEhSIixudWxsLCJCQSIsIjU2Il0sWyJMSFIiLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJBQSIsIjkxIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 21:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 23:21"
+        },
+        "duration": 156,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 1206",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power outlet",
+          "Stream media to your device",
+          "Carbon emissions estimate: 330 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 840,
+        "name": "Newark Liberty International Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1941,
+    "carbon_emissions": {
+      "this_flight": 6495000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 9072,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hWUVRFNE4zeFZRVEV5TURZYUN3aVVyemNRQWhvRFZWTkVPQnh3bEs4MyIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkVXUiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMTIwNiJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:20"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-30 08:20"
+        },
+        "duration": 480,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 766",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3591 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-30 09:55"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:45"
+        },
+        "duration": 890,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 235",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7161 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 95,
+        "name": "Dubai International Airport",
+        "id": "DXB"
+      }
+    ],
+    "total_duration": 1465,
+    "carbon_emissions": {
+      "this_flight": 10753000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": 33
+    },
+    "price": 9081,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RGU3pjMk5ueEZTekl6TlJvTENKcTJOeEFDR2dOVlUwUTRISENhdGpjPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkRYQiIsbnVsbCwiRUsiLCI3NjYiXSxbIkRYQiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkVLIiwiMjM1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:10"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-30 05:25"
+        },
+        "duration": 495,
+        "airplane": "Airbus A380",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 764",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3447 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-30 09:55"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:45"
+        },
+        "duration": 890,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 235",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7161 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 270,
+        "name": "Dubai International Airport",
+        "id": "DXB"
+      }
+    ],
+    "total_duration": 1655,
+    "carbon_emissions": {
+      "this_flight": 10609000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": 32
+    },
+    "price": 9081,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RGU3pjMk5IeEZTekl6TlJvTENKcTJOeEFDR2dOVlUwUTRISENhdGpjPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkRYQiIsbnVsbCwiRUsiLCI3NjQiXSxbIkRYQiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkVLIiwiMjM1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 13:30"
+        },
+        "arrival_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-29 23:40"
+        },
+        "duration": 490,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 762",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3591 kg"
+        ]
+      },
+      {
+        "departure_airport": {
+          "name": "Dubai International Airport",
+          "id": "DXB",
+          "time": "2026-09-30 09:55"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:45"
+        },
+        "duration": 890,
+        "airplane": "Boeing 777",
+        "airline": "Emirates",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+        "travel_class": "Business Class",
+        "flight_number": "EK 235",
+        "extensions": [
+          "Lie flat seat",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 7161 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 615,
+        "name": "Dubai International Airport",
+        "id": "DXB",
+        "overnight": true
+      }
+    ],
+    "total_duration": 1995,
+    "carbon_emissions": {
+      "this_flight": 10753000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": 33
+    },
+    "price": 9081,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/EK.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RGU3pjMk1ueEZTekl6TlJvTENKcTJOeEFDR2dOVlUwUTRISENhdGpjPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkRYQiIsbnVsbCwiRUsiLCI3NjIiXSxbIkRYQiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkVLIiwiMjM1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 18:50"
+        },
+        "arrival_airport": {
+          "name": "A\u00e9roport de Paris-Charles de Gaulle",
+          "id": "CDG",
+          "time": "2026-09-30 06:00"
+        },
+        "duration": 670,
+        "airplane": "Airbus A350",
+        "airline": "Air France",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+        "travel_class": "Business Class",
+        "flight_number": "AF 995",
+        "ticket_also_sold_by": [
+          "KLM"
+        ],
+        "extensions": [
+          "Individual suite",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3707 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "A\u00e9roport de Paris-Charles de Gaulle",
+          "id": "CDG",
+          "time": "2026-09-30 13:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:10"
+        },
+        "duration": 540,
+        "airplane": "Airbus A350",
+        "airline": "Air France",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+        "travel_class": "Business Class",
+        "flight_number": "AF 136",
+        "ticket_also_sold_by": [
+          "KLM"
+        ],
+        "extensions": [
+          "Individual suite",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2361 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 430,
+        "name": "A\u00e9roport de Paris-Charles de Gaulle",
+        "id": "CDG"
+      }
+    ],
+    "total_duration": 1640,
+    "carbon_emissions": {
+      "this_flight": 6069000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -25
+    },
+    "price": 9621,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AF.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RCUmprNU5YeEJSakV6TmhvTENPRGJPaEFDR2dOVlUwUTRISERnMnpvPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkNERyIsbnVsbCwiQUYiLCI5OTUiXSxbIkNERyIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkFGIiwiMTM2Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:00"
+        },
+        "arrival_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 635,
+        "airplane": "Boeing 747",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 573",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4130 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 08:50"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 11:00"
+        },
+        "duration": 550,
+        "airplane": "Boeing 787-10",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 945",
+        "ticket_also_sold_by": [
+          "Lufthansa"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2042 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 195,
+        "name": "Frankfurt Airport",
+        "id": "FRA"
+      }
+    ],
+    "total_duration": 1380,
+    "carbon_emissions": {
+      "this_flight": 6173000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -23
+    },
+    "price": 9782,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RNU0RVM00zeFZRVGswTlJvTENPTFpPeEFDR2dOVlUwUTRISERpMlRzPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkZSQSIsbnVsbCwiTEgiLCI1NzMiXSxbIkZSQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiOTQ1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:00"
+        },
+        "arrival_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 635,
+        "airplane": "Boeing 747",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 573",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4130 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 12:40"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 14:55"
+        },
+        "duration": 555,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 906",
+        "ticket_also_sold_by": [
+          "Lufthansa"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 2471 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 425,
+        "name": "Frankfurt Airport",
+        "id": "FRA"
+      }
+    ],
+    "total_duration": 1615,
+    "carbon_emissions": {
+      "this_flight": 6602000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -18
+    },
+    "price": 9782,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RNU0RVM00zeFZRVGt3TmhvTENPTFpPeEFDR2dOVlUwUTRISERpMlRzPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkZSQSIsbnVsbCwiTEgiLCI1NzMiXSxbIkZSQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiOTA2Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 19:00"
+        },
+        "arrival_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 05:35"
+        },
+        "duration": 635,
+        "airplane": "Boeing 747",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 573",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4130 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Frankfurt Airport",
+          "id": "FRA",
+          "time": "2026-09-30 17:20"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 19:55"
+        },
+        "duration": 575,
+        "airplane": "Airbus A340",
+        "airline": "Lufthansa",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+        "travel_class": "Business Class",
+        "flight_number": "LH 432",
+        "ticket_also_sold_by": [
+          "United"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3527 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 705,
+        "name": "Frankfurt Airport",
+        "id": "FRA"
+      }
+    ],
+    "total_duration": 1915,
+    "carbon_emissions": {
+      "this_flight": 7658000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -5
+    },
+    "price": 9782,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RNU0RVM00zeE1TRFF6TWhvTENPTFpPeEFDR2dOVlUwUTRISERpMlRzPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkZSQSIsbnVsbCwiTEgiLCI1NzMiXSxbIkZSQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIkxIIiwiNDMyIl1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 20:55"
+        },
+        "arrival_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-30 06:10"
+        },
+        "duration": 495,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 1364",
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 3333 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Hamad International Airport",
+          "id": "DOH",
+          "time": "2026-09-30 08:10"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 15:05"
+        },
+        "duration": 895,
+        "airplane": "Airbus A350",
+        "airline": "Qatar Airways",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+        "travel_class": "Business Class",
+        "flight_number": "QR 725",
+        "extensions": [
+          "Individual suite",
+          "Free Wi-Fi",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 5094 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 120,
+        "name": "Hamad International Airport",
+        "id": "DOH"
+      }
+    ],
+    "total_duration": 1510,
+    "carbon_emissions": {
+      "this_flight": 8427000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": 4
+    },
+    "price": 11259,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/QR.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hSVWpFek5qUjhVVkkzTWpVYUN3akUyMFFRQWhvRFZWTkVPQnh3eE50RSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkRPSCIsbnVsbCwiUVIiLCIxMzY0Il0sWyJET0giLCIyMDI2LTA5LTMwIiwiT1JEIixudWxsLCJRUiIsIjcyNSJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 18:20"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 20:08"
+        },
+        "duration": 168,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 254",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power outlet",
+          "Stream media to your device",
+          "Carbon emissions estimate: 330 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 635,
+        "name": "Newark Liberty International Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1748,
+    "carbon_emissions": {
+      "this_flight": 6495000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RWUVRFNE4zeFZRVEkxTkJvTENLRDNVaEFDR2dOVlUwUTRISENnOTFJPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkVXUiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMjU0Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "LaGuardia Airport",
+          "id": "LGA",
+          "time": "2026-09-30 18:29"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 20:13"
+        },
+        "duration": 164,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 598",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 353 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 644,
+        "name": "LaGuardia Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1753,
+    "carbon_emissions": {
+      "this_flight": 6518000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RWUVRFNE4zeFZRVFU1T0JvTENLRDNVaEFDR2dOVlUwUTRISENnOTFJPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkxHQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiNTk4Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "LaGuardia Airport",
+          "id": "LGA",
+          "time": "2026-09-30 19:29"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 21:13"
+        },
+        "duration": 164,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 1582",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 353 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 704,
+        "name": "LaGuardia Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1813,
+    "carbon_emissions": {
+      "this_flight": 6518000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hWUVRFNE4zeFZRVEUxT0RJYUN3aWc5MUlRQWhvRFZWTkVPQnh3b1BkUyIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkxHQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMTU4MiJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 19:45"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 21:32"
+        },
+        "duration": 167,
+        "airplane": "Airbus A321neo",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 546",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 273 kg"
+        ],
+        "often_delayed_by_over_30_min": true
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 720,
+        "name": "Newark Liberty International Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1832,
+    "carbon_emissions": {
+      "this_flight": 6438000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -20
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RWUVRFNE4zeFZRVFUwTmhvTENLRDNVaEFDR2dOVlUwUTRISENnOTFJPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkVXUiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiNTQ2Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "LaGuardia Airport",
+          "id": "LGA",
+          "time": "2026-09-30 20:27"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 22:11"
+        },
+        "duration": 164,
+        "airplane": "Boeing 737MAX 8 Passenger",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 2768",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 302 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 762,
+        "name": "LaGuardia Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1871,
+    "carbon_emissions": {
+      "this_flight": 6467000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -20
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hWUVRFNE4zeFZRVEkzTmpnYUN3aWc5MUlRQWhvRFZWTkVPQnh3b1BkUyIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkxHQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMjc2OCJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 20:40"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 22:28"
+        },
+        "duration": 168,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 1871",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power outlet",
+          "Stream media to your device",
+          "Carbon emissions estimate: 330 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 775,
+        "name": "Newark Liberty International Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1888,
+    "carbon_emissions": {
+      "this_flight": 6495000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3hWUVRFNE4zeFZRVEU0TnpFYUN3aWc5MUlRQWhvRFZWTkVPQnh3b1BkUyIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkVXUiIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiMTg3MSJdXV0="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 22:00"
+        },
+        "arrival_airport": {
+          "name": "Newark Liberty International Airport",
+          "id": "EWR",
+          "time": "2026-09-30 07:45"
+        },
+        "duration": 945,
+        "airplane": "Boeing 787",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "Business Class",
+        "flight_number": "UA 187",
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 6164 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "LaGuardia Airport",
+          "id": "LGA",
+          "time": "2026-09-30 21:27"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 22:59"
+        },
+        "duration": 152,
+        "airplane": "Boeing 737",
+        "airline": "United",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "travel_class": "First Class",
+        "flight_number": "UA 775",
+        "extensions": [
+          "Standard recliner seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 353 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 822,
+        "name": "LaGuardia Airport",
+        "id": "EWR"
+      }
+    ],
+    "total_duration": 1919,
+    "carbon_emissions": {
+      "this_flight": 6518000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -19
+    },
+    "price": 13588,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RWUVRFNE4zeFZRVGMzTlJvTENLRDNVaEFDR2dOVlUwUTRISENnOTFJPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkVXUiIsbnVsbCwiVUEiLCIxODciXSxbIkxHQSIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIlVBIiwiNzc1Il1dXQ=="
+  },
+  {
+    "flights": [
+      {
+        "departure_airport": {
+          "name": "O.R. Tambo International Airport",
+          "id": "JNB",
+          "time": "2026-09-29 23:15"
+        },
+        "arrival_airport": {
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS",
+          "time": "2026-09-30 10:20"
+        },
+        "duration": 665,
+        "airplane": "Boeing 777",
+        "airline": "KLM",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+        "travel_class": "Business Class",
+        "flight_number": "KL 592",
+        "ticket_also_sold_by": [
+          "Delta"
+        ],
+        "extensions": [
+          "Individual suite",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 4929 kg"
+        ],
+        "overnight": true
+      },
+      {
+        "departure_airport": {
+          "name": "Amsterdam Airport Schiphol",
+          "id": "AMS",
+          "time": "2026-09-30 13:00"
+        },
+        "arrival_airport": {
+          "name": "Chicago O'Hare International Airport",
+          "id": "ORD",
+          "time": "2026-09-30 14:30"
+        },
+        "duration": 510,
+        "airplane": "Boeing 787-10",
+        "airline": "KLM",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+        "travel_class": "Business Class",
+        "flight_number": "KL 611",
+        "ticket_also_sold_by": [
+          "Delta"
+        ],
+        "extensions": [
+          "Lie flat seat",
+          "Wi-Fi for a fee",
+          "In-seat power & USB outlets",
+          "On-demand video",
+          "Carbon emissions estimate: 1905 kg"
+        ]
+      }
+    ],
+    "layovers": [
+      {
+        "duration": 160,
+        "name": "Amsterdam Airport Schiphol",
+        "id": "AMS"
+      }
+    ],
+    "total_duration": 1335,
+    "carbon_emissions": {
+      "this_flight": 6835000,
+      "typical_for_this_route": 8067000,
+      "difference_percent": -15
+    },
+    "price": 14285,
+    "type": "One way",
+    "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/KL.png",
+    "booking_token": "WyJDalJJWkdkaFgxZGtiM2d0V1RSQlZEVmlSMmRDUnkwdExTMHRMUzB0TFhaMGFHOHhNa0ZCUVVGQlIyODFhRTQ0VFUwelExZEJFZ3RMVERVNU1ueExURFl4TVJvTENJYVlWeEFDR2dOVlUwUTRISENHbUZjPSIsW1siSk5CIiwiMjAyNi0wOS0yOSIsIkFNUyIsbnVsbCwiS0wiLCI1OTIiXSxbIkFNUyIsIjIwMjYtMDktMzAiLCJPUkQiLG51bGwsIktMIiwiNjExIl1dXQ=="
+  }
+]

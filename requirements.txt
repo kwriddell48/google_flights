@@ -1,0 +1,5 @@
+gpiozero>=1.6.2
+python-dotenv>=1.0.0
+colorama>=0.4.6
+google-search-results
+

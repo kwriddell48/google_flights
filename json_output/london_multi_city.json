@@ -1,0 +1,1331 @@
+{
+  "search_metadata": {
+    "id": "6a468f05484c09bef8d2ffd2",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/lagA1USCL1Ed07fifMwA3w/6a468f05484c09bef8d2ffd2.json",
+    "created_at": "2026-07-02 16:17:09 UTC",
+    "processed_at": "2026-07-02 16:17:09 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTA5LTEzagcIARIDT1JEcgcIARIDTEhSGh4SCjIwMjYtMDktMTZqBwgBEgNMSFJyBwgBEgNDUFQaHhIKMjAyNi0wOS0yOWoHCAESA0pOQnIHCAESA09SREABQAFIA2CgnAFwAZgBAw&tfu=EgQIAhAB",
+    "raw_html_file": "https://serpapi.com/searches/lagA1USCL1Ed07fifMwA3w/6a468f05484c09bef8d2ffd2.html",
+    "prettify_html_file": "https://serpapi.com/searches/lagA1USCL1Ed07fifMwA3w/6a468f05484c09bef8d2ffd2.prettify",
+    "total_time_taken": 4.79
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "3",
+    "travel_class": 3,
+    "adults": 2,
+    "max_price": "20000",
+    "currency": "USD",
+    "show_hidden": true,
+    "multi_city_json": "[{\"departure_id\": \"ORD\", \"arrival_id\": \"LHR\", \"date\": \"2026-09-13\"}, {\"departure_id\": \"LHR\", \"arrival_id\": \"CPT\", \"date\": \"2026-09-16\"}, {\"departure_id\": \"JNB\", \"arrival_id\": \"ORD\", \"date\": \"2026-09-29\"}]",
+    "deep_search": true,
+    "sort_by": "2"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 22:25"
+          },
+          "arrival_airport": {
+            "name": "Keflav\u00edk International Airport",
+            "id": "KEF",
+            "time": "2026-09-14 09:30"
+          },
+          "duration": 365,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Icelandair",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+          "travel_class": "Business Class",
+          "flight_number": "FI 856",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1073 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Keflav\u00edk International Airport",
+            "id": "KEF",
+            "time": "2026-09-14 16:10"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 20:20"
+          },
+          "duration": 190,
+          "airplane": "Airbus A321neo",
+          "airline": "Icelandair",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+          "travel_class": "Business Class",
+          "flight_number": "FI 454",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 446 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 400,
+          "name": "Keflav\u00edk International Airport",
+          "id": "KEF"
+        }
+      ],
+      "total_duration": 955,
+      "carbon_emissions": {
+        "this_flight": 1520000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -54
+      },
+      "price": 15166,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RHU1RnMU5ueEdTVFExTkJvTENMaklYQkFDR2dOVlUwUTRISEM0eUZ3PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIktFRiIsbnVsbCwiRkkiLCI4NTYiXSxbIktFRiIsIjIwMjYtMDktMTQiLCJMSFIiLG51bGwsIkZJIiwiNDU0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 17:00"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:50"
+          },
+          "duration": 470,
+          "airplane": "Boeing 777",
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "travel_class": "Business Class",
+          "flight_number": "BA 294",
+          "extensions": [
+            "Individual suite",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3333 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 470,
+      "carbon_emissions": {
+        "this_flight": 3333000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 2
+      },
+      "price": 18057,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ1ZDUVRJNU5Cb0xDTTZhYmhBQ0dnTlZVMFE0SEhET21tND0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkJBIiwiMjk0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 19:05"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 787-10",
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "travel_class": "Business Class",
+          "flight_number": "BA 298",
+          "extensions": [
+            "Individual suite",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2341 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "total_duration": 480,
+      "carbon_emissions": {
+        "this_flight": 2341000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -28
+      },
+      "price": 18057,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ1ZDUVRJNU9Cb0xDTTZhYmhBQ0dnTlZVMFE0SEhET21tND0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkJBIiwiMjk4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 21:15"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 11:15"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "travel_class": "Business Class",
+          "flight_number": "BA 296",
+          "extensions": [
+            "Individual suite",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3333 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "total_duration": 480,
+      "carbon_emissions": {
+        "this_flight": 3333000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 2
+      },
+      "price": 18057,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ1ZDUVRJNU5ob0xDTTZhYmhBQ0dnTlZVMFE0SEhET21tND0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkJBIiwiMjk2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 16:25"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:45"
+          },
+          "duration": 500,
+          "airplane": "Boeing 767",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Business Class",
+          "flight_number": "UA 929",
+          "ticket_also_sold_by": [
+            "Lufthansa"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3290 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 500,
+      "carbon_emissions": {
+        "this_flight": 3290000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 1
+      },
+      "price": 18502,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ2RWUVRreU9TTXhHZ3NJb3Zad0VBSWFBMVZUUkRnY2NLTDJjQT09IixbWyJPUkQiLCIyMDI2LTA5LTEzIiwiTEhSIixudWxsLCJVQSIsIjkyOSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 14:01"
+          },
+          "arrival_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 17:30"
+          },
+          "duration": 149,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 646",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 314 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 18:40"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:30"
+          },
+          "duration": 410,
+          "airplane": "Airbus A330",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 866",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2462 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 70,
+          "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+          "id": "YUL"
+        }
+      ],
+      "total_duration": 629,
+      "carbon_emissions": {
+        "this_flight": 2777000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -15
+      },
+      "price": 18508,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RWUVRZME5ueEJRemcyTmhvTENLTDdjQkFDR2dOVlUwUTRISENpKzNBPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllVTCIsbnVsbCwiVUEiLCI2NDYiXSxbIllVTCIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkFDIiwiODY2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 12:59"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 15:46"
+          },
+          "duration": 107,
+          "airplane": "Airbus A319",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1219",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 270 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 18:35"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:35"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 854",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3085 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 169,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 696,
+      "carbon_emissions": {
+        "this_flight": 3356000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 3
+      },
+      "price": 18518,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3hWUVRFeU1UbDhRVU00TlRRYUN3ak9nbkVRQWhvRFZWTkVPQnh3em9KeCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiVUEiLCIxMjE5Il0sWyJZWVoiLCIyMDI2LTA5LTEzIiwiTEhSIixudWxsLCJBQyIsIjg1NCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 14:15"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 17:01"
+          },
+          "duration": 106,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 506",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 18:35"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:35"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 854",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3085 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 94,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 620,
+      "carbon_emissions": {
+        "this_flight": 3364000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 3
+      },
+      "price": 18518,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RCUXpVd05ueEJRemcxTkJvTENNNkNjUkFDR2dOVlUwUTRISERPZ25FPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDYiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkFDIiwiODU0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:45"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 18:30"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 508",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:15"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 08:35"
+          },
+          "duration": 440,
+          "airplane": "Airbus A330",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 856",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2659 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 105,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 650,
+      "carbon_emissions": {
+        "this_flight": 2938000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -10
+      },
+      "price": 18518,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RCUXpVd09IeEJRemcxTmhvTENNNkNjUkFDR2dOVlUwUTRISERPZ25FPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDgiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkFDIiwiODU2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 16:35"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 19:37"
+          },
+          "duration": 122,
+          "airplane": "Embraer 175",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 5918",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 296 kg"
+          ],
+          "plane_and_crew_by": "SkyWest DBA United Express"
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 21:35"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:35"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 852",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2903 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 118,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 660,
+      "carbon_emissions": {
+        "this_flight": 3200000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -2
+      },
+      "price": 18518,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3hWUVRVNU1UaDhRVU00TlRJYUN3ak9nbkVRQWhvRFZWTkVPQnh3em9KeCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiVUEiLCI1OTE4Il0sWyJZWVoiLCIyMDI2LTA5LTEzIiwiTEhSIixudWxsLCJBQyIsIjg1MiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 17:35"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:18"
+          },
+          "duration": 103,
+          "airplane": "Embraer 175",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 8912",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 345 kg"
+          ],
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": "Air Canada Express - Jazz"
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 21:35"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:35"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 852",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2903 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 77,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 600,
+      "carbon_emissions": {
+        "this_flight": 3249000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -1
+      },
+      "price": 18518,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3hCUXpnNU1USjhRVU00TlRJYUN3ak9nbkVRQWhvRFZWTkVPQnh3em9KeCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI4OTEyIl0sWyJZWVoiLCIyMDI2LTA5LTEzIiwiTEhSIixudWxsLCJBQyIsIjg1MiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:40"
+          },
+          "arrival_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 19:01"
+          },
+          "duration": 141,
+          "airplane": "Embraer 175",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 8484",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 530 kg"
+          ],
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": "Air Canada Express - Jazz"
+        },
+        {
+          "departure_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 22:10"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 10:00"
+          },
+          "duration": 410,
+          "airplane": "Airbus A330",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 864",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2462 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 189,
+          "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+          "id": "YUL"
+        }
+      ],
+      "total_duration": 740,
+      "carbon_emissions": {
+        "this_flight": 2993000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -8
+      },
+      "price": 18558,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZzVCUXpnME9EUjhRVU00TmpRak1Sb0xDSmFpY1JBQ0dnTlZVMFE0SEhDV29uRT0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJZVUwiLG51bGwsIkFDIiwiODQ4NCJdLFsiWVVMIiwiMjAyNi0wOS0xMyIsIkxIUiIsbnVsbCwiQUMiLCI4NjQiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:45"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 18:30"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 508",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 21:35"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:35"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 852",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2903 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 185,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 710,
+      "carbon_emissions": {
+        "this_flight": 3182000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -3
+      },
+      "price": 18568,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RCUXpVd09IeEJRemcxTWhvTENNS3BjUkFDR2dOVlUwUTRISERDcVhFPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDgiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkFDIiwiODUyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 17:35"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:18"
+          },
+          "duration": 103,
+          "airplane": "Embraer 175",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 8912",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 345 kg"
+          ],
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": "Air Canada Express - Jazz"
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 23:50"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 11:50"
+          },
+          "duration": 420,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 858",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3085 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 212,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 735,
+      "carbon_emissions": {
+        "this_flight": 3431000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 5
+      },
+      "price": 18568,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZzVCUXpnNU1USjhRVU00TlRnak1Sb0xDTUtwY1JBQ0dnTlZVMFE0SEhEQ3FYRT0iLFtbIk9SRCIsIjIwMjYtMDktMTMiLCJZWVoiLG51bGwsIkFDIiwiODkxMiJdLFsiWVlaIiwiMjAyNi0wOS0xMyIsIkxIUiIsbnVsbCwiQUMiLCI4NTgiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 11:25"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 05:45"
+          },
+          "duration": 620,
+          "airplane": "Boeing 787",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 186",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3652 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 07:50"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:50"
+          },
+          "duration": 240,
+          "airplane": "Airbus A330",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 1979",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1400 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 125,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 985,
+      "carbon_emissions": {
+        "this_flight": 5053000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 54
+      },
+      "price": 18576,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3hVU3pFNE5ueFVTekU1TnprYUN3aXlzSEVRQWhvRFZWTkVPQnh3c3JCeCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIklTVCIsbnVsbCwiVEsiLCIxODYiXSxbIklTVCIsIjIwMjYtMDktMTQiLCJMSFIiLG51bGwsIlRLIiwiMTk3OSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 11:25"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 05:45"
+          },
+          "duration": 620,
+          "airplane": "Boeing 787",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 186",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3652 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 10:10"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 12:10"
+          },
+          "duration": 240,
+          "airplane": "Airbus A321neo",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 1989",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 576 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 265,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 1125,
+      "carbon_emissions": {
+        "this_flight": 4229000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 29
+      },
+      "price": 18576,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3hVU3pFNE5ueFVTekU1T0RrYUN3aXlzSEVRQWhvRFZWTkVPQnh3c3JCeCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIklTVCIsbnVsbCwiVEsiLCIxODYiXSxbIklTVCIsIjIwMjYtMDktMTQiLCJMSFIiLG51bGwsIlRLIiwiMTk4OSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 20:10"
+          },
+          "arrival_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 14:50"
+          },
+          "duration": 640,
+          "airplane": "Boeing 777",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 6",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4654 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Istanbul Airport",
+            "id": "IST",
+            "time": "2026-09-14 19:05"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 21:05"
+          },
+          "duration": 240,
+          "airplane": "Airbus A350",
+          "airline": "Turkish Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+          "travel_class": "Business Class",
+          "flight_number": "TK 1983",
+          "extensions": [
+            "Individual suite",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1442 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 255,
+          "name": "Istanbul Airport",
+          "id": "IST"
+        }
+      ],
+      "total_duration": 1135,
+      "carbon_emissions": {
+        "this_flight": 6097000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": 86
+      },
+      "price": 18576,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/TK.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3BVU3paOFZFc3hPVGd6R2dzSXNyQnhFQUlhQTFWVFJEZ2NjTEt3Y1E9PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIklTVCIsbnVsbCwiVEsiLCI2Il0sWyJJU1QiLCIyMDI2LTA5LTE0IiwiTEhSIixudWxsLCJUSyIsIjE5ODMiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 14:15"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 17:01"
+          },
+          "duration": 106,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 506",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:15"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 08:35"
+          },
+          "duration": 440,
+          "airplane": "Airbus A330",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 856",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2659 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 194,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 740,
+      "carbon_emissions": {
+        "this_flight": 2938000,
+        "typical_for_this_route": 3271000,
+        "difference_percent": -10
+      },
+      "price": 19164,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJWWtNelpUZHlRVGRSZGxsQlJVNVFNVkZDUnkwdExTMHRMUzB0TFMxMmQyMXNOVUZCUVVGQlIzQkhhbmRWU21odGNHZEJFZ3RCUXpVd05ueEJRemcxTmhvTENPTDdkQkFDR2dOVlUwUTRISERpKzNRPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDYiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJMSFIiLG51bGwsIkFDIiwiODU2Il1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpN9RbtOSTDqKIPxWc_D6rdSysaWVh6d-NW7yz7yFXKRwh5RN5BpNIoXEwH1XVcFdLWqn6Sm8_Y_zmeg",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYH83YXny8hR4M7k5BMFq4vUT6LNtVABQzgs2pg-hcpSZq3oMBOQK3xh591AAJv2Qx4uvFZUGqOVt4kuoCUOklISunmndJleOoSef_7QE"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "CPT",
+            "name": "Cape Town International Airport"
+          },
+          "city": "Cape Town",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXlRzlrZ8VCaZARkBzNaWRnqUH7X7r9SpQ3Gyfw_UrwGsi6WODphQN2wTRxD5r6YjJ8FzjNVDgahCrDw",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb5G7yH9TRYzrQIpeUnPbxZR6MHURQbeRYY3a3ua2Yg0ZOERedsiW8mbRZYlKgr3fiYAsx30sKS3cJfNo4TZffeW3OjraWijN-5DWUwBc"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "JNB",
+            "name": "O.R. Tambo International Airport"
+          },
+          "city": "Johannesburg",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTep5ZfhrInqGFl0MxDzDwL4rIzW70vWlMV2hcNC8AEk2wntFXZRRUa3LjInGXAn8xcHLkZ52pm7OSPKw",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3YRDRUD4AMm1W7B6rTe3nslVmynx_x0HGBJC9wFQC1hxK8mfAtFXEsOu7mjluxwPK4NkCHR-CQfFVBOz0uYdxrTRQGQnyteSCd6B-Aw"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ]
+    }
+  ]
+}

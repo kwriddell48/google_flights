@@ -1,0 +1,1143 @@
+{
+  "search_metadata": {
+    "id": "6a468f19f357f62473e489b8",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/1UydNUy5gDyWcQDlo1_6lg/6a468f19f357f62473e489b8.json",
+    "created_at": "2026-07-02 16:17:29 UTC",
+    "processed_at": "2026-07-02 16:17:29 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoeEgoyMDI2LTA5LTEzagcIARIDT1JEcgcIARIDWlJIGh4SCjIwMjYtMDktMTZqBwgBEgNaUkhyBwgBEgNDUFQaHhIKMjAyNi0wOS0yOWoHCAESA0pOQnIHCAESA09SREABQAFIA2CgnAFwAZgBAw&tfu=EgQIAhAB",
+    "raw_html_file": "https://serpapi.com/searches/1UydNUy5gDyWcQDlo1_6lg/6a468f19f357f62473e489b8.html",
+    "prettify_html_file": "https://serpapi.com/searches/1UydNUy5gDyWcQDlo1_6lg/6a468f19f357f62473e489b8.prettify",
+    "total_time_taken": 12.28
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "3",
+    "travel_class": 3,
+    "adults": 2,
+    "max_price": "20000",
+    "currency": "USD",
+    "show_hidden": true,
+    "multi_city_json": "[{\"departure_id\": \"ORD\", \"arrival_id\": \"ZRH\", \"date\": \"2026-09-13\"}, {\"departure_id\": \"ZRH\", \"arrival_id\": \"CPT\", \"date\": \"2026-09-16\"}, {\"departure_id\": \"JNB\", \"arrival_id\": \"ORD\", \"date\": \"2026-09-29\"}]",
+    "deep_search": true,
+    "sort_by": "2"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 14:20"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:10"
+          },
+          "duration": 530,
+          "airplane": "Airbus A330",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 7",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3145 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 530,
+      "carbon_emissions": {
+        "this_flight": 3146000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 2
+      },
+      "price": 17818,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ05NV0RjYUN3amUzMndRQWhvRFZWTkVPQnh3M3Q5cyIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIlpSSCIsbnVsbCwiTFgiLCI3Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:50"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 07:45"
+          },
+          "duration": 535,
+          "airplane": "Boeing 767",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Business Class",
+          "flight_number": "UA 3",
+          "ticket_also_sold_by": [
+            "SWISS"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3604 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 535,
+      "carbon_emissions": {
+        "this_flight": 3604000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 17
+      },
+      "price": 17818,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ05WUVRNYUN3amUzMndRQWhvRFZWTkVPQnh3M3Q5cyIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIlpSSCIsbnVsbCwiVUEiLCIzIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 19:05"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 10:50"
+          },
+          "duration": 525,
+          "airplane": "Boeing 777",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 9",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3506 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 525,
+      "carbon_emissions": {
+        "this_flight": 3507000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 14
+      },
+      "price": 17818,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ05NV0RrYUN3amUzMndRQWhvRFZWTkVPQnh3M3Q5cyIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIlpSSCIsbnVsbCwiTFgiLCI5Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 11:05"
+          },
+          "arrival_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 14:18"
+          },
+          "duration": 133,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 522",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 428 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+            "id": "YUL",
+            "time": "2026-09-13 16:40"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:10"
+          },
+          "duration": 450,
+          "airplane": "Airbus A340",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 87",
+          "ticket_also_sold_by": [
+            "Air Canada"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3498 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true,
+          "plane_and_crew_by": "Edelweiss Air"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 142,
+          "name": "Montr\u00e9al-Pierre Elliott Trudeau International Airport",
+          "id": "YUL"
+        }
+      ],
+      "total_duration": 725,
+      "carbon_emissions": {
+        "this_flight": 3928000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 27
+      },
+      "price": 17824,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3BCUXpVeU1ueE1XRGczR2dzSTN1UnNFQUlhQTFWVFJEZ2NjTjdrYkE9PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllVTCIsbnVsbCwiQUMiLCI1MjIiXSxbIllVTCIsIjIwMjYtMDktMTMiLCJaUkgiLG51bGwsIkxYIiwiODciXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 09:07"
+          },
+          "arrival_airport": {
+            "name": "Boston Logan International Airport",
+            "id": "BOS",
+            "time": "2026-09-13 12:50"
+          },
+          "duration": 163,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1117",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 308 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Boston Logan International Airport",
+            "id": "BOS",
+            "time": "2026-09-13 17:10"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:20"
+          },
+          "duration": 430,
+          "airplane": "Airbus A350",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 55",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3141 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 260,
+          "name": "Boston Logan International Airport",
+          "id": "BOS"
+        }
+      ],
+      "total_duration": 853,
+      "carbon_emissions": {
+        "this_flight": 3449000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 12
+      },
+      "price": 17827,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RWUVRFeE1UZDhURmcxTlJvTENPTG1iQkFDR2dOVlUwUTRISERpNW13PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkJPUyIsbnVsbCwiVUEiLCIxMTE3Il0sWyJCT1MiLCIyMDI2LTA5LTEzIiwiWlJIIixudWxsLCJMWCIsIjU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 10:25"
+          },
+          "arrival_airport": {
+            "name": "Boston Logan International Airport",
+            "id": "BOS",
+            "time": "2026-09-13 14:07"
+          },
+          "duration": 162,
+          "airplane": "Boeing 737",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1606",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 368 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Boston Logan International Airport",
+            "id": "BOS",
+            "time": "2026-09-13 17:10"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:20"
+          },
+          "duration": 430,
+          "airplane": "Airbus A350",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 55",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3141 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 183,
+          "name": "Boston Logan International Airport",
+          "id": "BOS"
+        }
+      ],
+      "total_duration": 775,
+      "carbon_emissions": {
+        "this_flight": 3510000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 14
+      },
+      "price": 17827,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RWUVRFMk1EWjhURmcxTlJvTENPTG1iQkFDR2dOVlUwUTRISERpNW13PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkJPUyIsbnVsbCwiVUEiLCIxNjA2Il0sWyJCT1MiLCIyMDI2LTA5LTEzIiwiWlJIIixudWxsLCJMWCIsIjU1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 10:43"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 13:42"
+          },
+          "duration": 119,
+          "airplane": "Embraer 175",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Business Class",
+          "flight_number": "UA 3615",
+          "ticket_also_sold_by": [
+            "Air Canada"
+          ],
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 296 kg"
+          ],
+          "plane_and_crew_by": "Republic Airways DBA United Express"
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 16:30"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:30"
+          },
+          "duration": 480,
+          "airplane": "Airbus A330",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 81",
+          "ticket_also_sold_by": [
+            "United",
+            "Air Canada"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2805 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 168,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 767,
+      "carbon_emissions": {
+        "this_flight": 3102000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 0
+      },
+      "price": 17834,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RWUVRNMk1UVjhURmc0TVJvTENJcnNiQkFDR2dOVlUwUTRISENLN0d3PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiVUEiLCIzNjE1Il0sWyJZWVoiLCIyMDI2LTA5LTEzIiwiWlJIIixudWxsLCJMWCIsIjgxIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 12:59"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 15:46"
+          },
+          "duration": 107,
+          "airplane": "Airbus A319",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Business Class",
+          "flight_number": "UA 1219",
+          "ticket_also_sold_by": [
+            "Air Canada"
+          ],
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 270 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:05"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 10:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 880",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3166 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 259,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 846,
+      "carbon_emissions": {
+        "this_flight": 3437000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 11
+      },
+      "price": 17834,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3hWUVRFeU1UbDhRVU00T0RBYUN3aUs3R3dRQWhvRFZWTkVPQnh3aXV4cyIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiVUEiLCIxMjE5Il0sWyJZWVoiLCIyMDI2LTA5LTEzIiwiWlJIIixudWxsLCJBQyIsIjg4MCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 21:40"
+          },
+          "arrival_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2026-09-14 13:10"
+          },
+          "duration": 510,
+          "airplane": "Airbus A350",
+          "airline": "Lufthansa",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LH.png",
+          "travel_class": "Business Class",
+          "flight_number": "LH 435",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3388 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Munich International Airport",
+            "id": "MUC",
+            "time": "2026-09-14 15:10"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 16:10"
+          },
+          "duration": 60,
+          "airplane": "Embraer 190 E2",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 1105",
+          "ticket_also_sold_by": [
+            "United"
+          ],
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 147 kg"
+          ],
+          "plane_and_crew_by": "Helvetic"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 120,
+          "name": "Munich International Airport",
+          "id": "MUC"
+        }
+      ],
+      "total_duration": 690,
+      "carbon_emissions": {
+        "this_flight": 3536000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 14
+      },
+      "price": 17864,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3hNU0RRek5YeE1XREV4TURVYUN3anFnMjBRQWhvRFZWTkVPQnh3Nm9OdCIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIk1VQyIsbnVsbCwiTEgiLCI0MzUiXSxbIk1VQyIsIjIwMjYtMDktMTQiLCJaUkgiLG51bGwsIkxYIiwiMTEwNSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 09:50"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 12:35"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 504",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 16:30"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 06:30"
+          },
+          "duration": 480,
+          "airplane": "Airbus A330",
+          "airline": "SWISS",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png",
+          "travel_class": "Business Class",
+          "flight_number": "LX 81",
+          "ticket_also_sold_by": [
+            "Air Canada"
+          ],
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 2805 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 235,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 820,
+      "carbon_emissions": {
+        "this_flight": 3084000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 0
+      },
+      "price": 17883,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3BCUXpVd05IeE1XRGd4R2dzSS9wSnRFQUlhQTFWVFJEZ2NjUDZTYlE9PSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDQiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJaUkgiLG51bGwsIkxYIiwiODEiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 09:50"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 12:35"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 504",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:05"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 10:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 880",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3166 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 450,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 1035,
+      "carbon_emissions": {
+        "this_flight": 3445000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 12
+      },
+      "price": 17883,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RCUXpVd05IeEJRemc0TUJvTENQNlNiUkFDR2dOVlUwUTRISEQra20wPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDQiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJaUkgiLG51bGwsIkFDIiwiODgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 14:15"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 17:01"
+          },
+          "duration": 106,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 506",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:05"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 10:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 880",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3166 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 184,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 770,
+      "carbon_emissions": {
+        "this_flight": 3445000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 12
+      },
+      "price": 17883,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RCUXpVd05ueEJRemc0TUJvTENQNlNiUkFDR2dOVlUwUTRISEQra20wPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDYiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJaUkgiLG51bGwsIkFDIiwiODgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 15:45"
+          },
+          "arrival_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 18:30"
+          },
+          "duration": 105,
+          "airplane": "Airbus A220-300 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 508",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 278 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Toronto Pearson International Airport",
+            "id": "YYZ",
+            "time": "2026-09-13 20:05"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 10:05"
+          },
+          "duration": 480,
+          "airplane": "Boeing 777",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Business Class",
+          "flight_number": "AC 880",
+          "extensions": [
+            "Lie flat seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 3166 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 95,
+          "name": "Toronto Pearson International Airport",
+          "id": "YYZ"
+        }
+      ],
+      "total_duration": 680,
+      "carbon_emissions": {
+        "this_flight": 3445000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 12
+      },
+      "price": 17883,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RCUXpVd09IeEJRemc0TUJvTENQNlNiUkFDR2dOVlUwUTRISEQra20wPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIllZWiIsbnVsbCwiQUMiLCI1MDgiXSxbIllZWiIsIjIwMjYtMDktMTMiLCJaUkgiLG51bGwsIkFDIiwiODgwIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 17:00"
+          },
+          "arrival_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 06:50"
+          },
+          "duration": 470,
+          "airplane": "Boeing 777",
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "travel_class": "First Class",
+          "flight_number": "BA 294",
+          "extensions": [
+            "Lie flat seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 4166 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Heathrow Airport",
+            "id": "LHR",
+            "time": "2026-09-14 09:15"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 12:10"
+          },
+          "duration": 115,
+          "airplane": "Airbus A321neo",
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "travel_class": "Business Class",
+          "flight_number": "BA 732",
+          "legroom": "30 in",
+          "extensions": [
+            "Average legroom (30 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "Carbon emissions estimate: 205 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 145,
+          "name": "Heathrow Airport",
+          "id": "LHR"
+        }
+      ],
+      "total_duration": 730,
+      "carbon_emissions": {
+        "this_flight": 4371000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": 42
+      },
+      "price": 18718,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RDUVRJNU5IeENRVGN6TWhvTENPNmVjaEFDR2dOVlUwUTRISER1bm5JPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIkxIUiIsbnVsbCwiQkEiLCIyOTQiXSxbIkxIUiIsIjIwMjYtMDktMTQiLCJaUkgiLG51bGwsIkJBIiwiNzMyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2026-09-13 19:25"
+          },
+          "arrival_airport": {
+            "name": "Keflav\u00edk International Airport",
+            "id": "KEF",
+            "time": "2026-09-14 06:40"
+          },
+          "duration": 375,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "Icelandair",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+          "travel_class": "Business Class",
+          "flight_number": "FI 852",
+          "extensions": [
+            "Extra reclining seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1033 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Keflav\u00edk International Airport",
+            "id": "KEF",
+            "time": "2026-09-14 07:20"
+          },
+          "arrival_airport": {
+            "name": "Zurich Airport",
+            "id": "ZRH",
+            "time": "2026-09-14 13:05"
+          },
+          "duration": 225,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Icelandair",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+          "travel_class": "Business Class",
+          "flight_number": "FI 568",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 609 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 40,
+          "name": "Keflav\u00edk International Airport",
+          "id": "KEF"
+        }
+      ],
+      "total_duration": 640,
+      "carbon_emissions": {
+        "this_flight": 1643000,
+        "typical_for_this_route": 3089000,
+        "difference_percent": -47
+      },
+      "price": 18729,
+      "type": "Multi-city",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/FI.png",
+      "departure_token": "WyJDalJJYUVaNlRrOHljVlJQVEUxQlJHMVNjMUZDUnkwdExTMHRMUzB0Y0daaWFtTXhOVUZCUVVGQlIzQkhhbmxCUTI5Mk0yRkJFZ3RHU1RnMU1ueEdTVFUyT0JvTENJU29jaEFDR2dOVlUwUTRISENFcUhJPSIsW1siT1JEIiwiMjAyNi0wOS0xMyIsIktFRiIsbnVsbCwiRkkiLCI4NTIiXSxbIktFRiIsIjIwMjYtMDktMTQiLCJaUkgiLG51bGwsIkZJIiwiNTY4Il1dXQ=="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ZRH",
+            "name": "Zurich Airport"
+          },
+          "city": "Z\u00fcrich",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCRBubxyDtBeVMRuz8mYJfJ6BXcFZgrTOweDpS6aFKjmb4NETUN-HyOzK-pGI48nh0A-laBLn2qEFiEw",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqRPVbtpLlsqXRSs-iYHZmiU2ke8OOzQRoYeU-uCnKtlNNCFTFVrh49_PZLZIJ1DIiA3PBicI1_9uy0JvCaRFEncw3D3fo_PuwaaOFqwI"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "ZRH",
+            "name": "Zurich Airport"
+          },
+          "city": "Z\u00fcrich",
+          "country": "Switzerland",
+          "country_code": "CH",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCRBubxyDtBeVMRuz8mYJfJ6BXcFZgrTOweDpS6aFKjmb4NETUN-HyOzK-pGI48nh0A-laBLn2qEFiEw",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqRPVbtpLlsqXRSs-iYHZmiU2ke8OOzQRoYeU-uCnKtlNNCFTFVrh49_PZLZIJ1DIiA3PBicI1_9uy0JvCaRFEncw3D3fo_PuwaaOFqwI"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "CPT",
+            "name": "Cape Town International Airport"
+          },
+          "city": "Cape Town",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXlRzlrZ8VCaZARkBzNaWRnqUH7X7r9SpQ3Gyfw_UrwGsi6WODphQN2wTRxD5r6YjJ8FzjNVDgahCrDw",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb5G7yH9TRYzrQIpeUnPbxZR6MHURQbeRYY3a3ua2Yg0ZOERedsiW8mbRZYlKgr3fiYAsx30sKS3cJfNo4TZffeW3OjraWijN-5DWUwBc"
+        }
+      ]
+    },
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "JNB",
+            "name": "O.R. Tambo International Airport"
+          },
+          "city": "Johannesburg",
+          "country": "South Africa",
+          "country_code": "ZA",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTep5ZfhrInqGFl0MxDzDwL4rIzW70vWlMV2hcNC8AEk2wntFXZRRUa3LjInGXAn8xcHLkZ52pm7OSPKw",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK3YRDRUD4AMm1W7B6rTe3nslVmynx_x0HGBJC9wFQC1hxK8mfAtFXEsOu7mjluxwPK4NkCHR-CQfFVBOz0uYdxrTRQGQnyteSCd6B-Aw"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ]
+    }
+  ]
+}
