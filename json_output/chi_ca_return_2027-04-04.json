@@ -1,0 +1,1107 @@
+{
+  "search_metadata": {
+    "id": "6b0b25909b4f1fe7c0f2b690",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/9q2SKpYXcszjoHUTehVE7aOh5vJncokqoQNTrDKUhB4/6b0b25909b4f1fe7c0f2b690.json",
+    "markdown_endpoint": "https://serpapi.com/searches/9q2SKpYXcszjoHUTehVE7aOh5vJncokqoQNTrDKUhB4/6b0b25909b4f1fe7c0f2b690.md",
+    "created_at": "2026-11-28 19:03:44 UTC",
+    "processed_at": "2026-11-28 19:03:44 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAho7EgoyMDI3LTA0LTA0KABqBwgBEgNTRk9qBwgBEgNPQUtqBwgBEgNTTUZyBwgBEgNPUkRyBwgBEgNNRFdAAUABSARwAZgBAg&tfu=EgQIAhAB",
+    "raw_html_file": "https://serpapi.com/searches/9q2SKpYXcszjoHUTehVE7aOh5vJncokqoQNTrDKUhB4/6b0b25909b4f1fe7c0f2b690.html",
+    "prettify_html_file": "https://serpapi.com/searches/9q2SKpYXcszjoHUTehVE7aOh5vJncokqoQNTrDKUhB4/6b0b25909b4f1fe7c0f2b690.prettify",
+    "total_time_taken": 0.55
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "2",
+    "departure_id": "SFO,OAK,SMF",
+    "arrival_id": "ORD,MDW",
+    "outbound_date": "2027-04-04",
+    "travel_class": 4,
+    "adults": 2,
+    "stops": 1,
+    "currency": "USD",
+    "show_hidden": true,
+    "deep_search": true,
+    "sort_by": "2"
+  },
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sacramento International Airport",
+            "id": "SMF",
+            "time": "2027-04-04 23:49"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 05:52"
+          },
+          "duration": 243,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 445",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 581 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 243,
+      "carbon_emissions": {
+        "this_flight": 581000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -28
+      },
+      "price": 1171,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZWUVRRME5Sb0xDTmlTQnhBQ0dnTlZVMFE0SEhEWWtnYz0iLFtbIlNNRiIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiNDQ1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 06:08"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 12:34"
+          },
+          "duration": 266,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 2614",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 714 kg"
+          ]
+        }
+      ],
+      "total_duration": 266,
+      "carbon_emissions": {
+        "this_flight": 714000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -11
+      },
+      "price": 1219,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRJMk1UUWFDd2lXdUFjUUFob0RWVk5FT0J4d2xyZ0giLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMjYxNCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 23:25"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 05:41"
+          },
+          "duration": 256,
+          "airplane": "Airbus A321",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 866",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 784 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 256,
+      "carbon_emissions": {
+        "this_flight": 784000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -3
+      },
+      "price": 1219,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZCUVRnMk5ob0xDSmE0QnhBQ0dnTlZVMFE0SEhDV3VBYz0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiODY2Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 05:00"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 11:29"
+          },
+          "duration": 269,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2677",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 269,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1277,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJMk56Y2FDd2krNVFjUUFob0RWVk5FT0J4d3Z1VUgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjY3NyJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 18:30"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 01:00"
+          },
+          "duration": 270,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1931",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 270,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1277,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRFNU16RWFDd2krNVFjUUFob0RWVk5FT0J4d3Z1VUgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMTkzMSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 22:35"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 04:54"
+          },
+          "duration": 259,
+          "airplane": "Boeing 757",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2278",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 797 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 259,
+      "carbon_emissions": {
+        "this_flight": 797000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -1
+      },
+      "price": 1277,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJeU56Z2FDd2krNVFjUUFob0RWVk5FT0J4d3Z1VUgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjI3OCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 22:50"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 05:17"
+          },
+          "duration": 267,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2097",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 267,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1277,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJd09UY2FDd2krNVFjUUFob0RWVk5FT0J4d3Z1VUgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjA5NyJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 23:45"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 06:09"
+          },
+          "duration": 264,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 368",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 264,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1277,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZWUVRNMk9Cb0xDTDdsQnhBQ0dnTlZVMFE0SEhDKzVRYz0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMzY4Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 00:50"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 07:07"
+          },
+          "duration": 257,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 224",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "total_duration": 257,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1297,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZWUVRJeU5Cb0xDTTcwQnhBQ0dnTlZVMFE0SEhETzlBYz0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjI0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 08:02"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 14:28"
+          },
+          "duration": 266,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 3250",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 714 kg"
+          ]
+        }
+      ],
+      "total_duration": 266,
+      "carbon_emissions": {
+        "this_flight": 714000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -11
+      },
+      "price": 1347,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRNeU5UQWFDd2lZbkFnUUFob0RWVk5FT0J4d21Kd0kiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMzI1MCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 17:45"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-05 00:01"
+          },
+          "duration": 256,
+          "airplane": "Airbus A321",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 2174",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 784 kg"
+          ]
+        }
+      ],
+      "total_duration": 256,
+      "carbon_emissions": {
+        "this_flight": 784000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -3
+      },
+      "price": 1347,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRJeE56UWFDd2lZbkFnUUFob0RWVk5FT0J4d21Kd0kiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMjE3NCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 06:35"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 13:03"
+          },
+          "duration": 268,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2091",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 268,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1368,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJd09URWFDd2lFckFnUUFob0RWVk5FT0J4d2hLd0kiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjA5MSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 16:55"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 23:22"
+          },
+          "duration": 267,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1482",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 267,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 1368,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRFME9ESWFDd2lFckFnUUFob0RWVk5FT0J4d2hLd0kiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMTQ4MiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sacramento International Airport",
+            "id": "SMF",
+            "time": "2027-04-04 06:20"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 12:35"
+          },
+          "duration": 255,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 1859",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 726 kg"
+          ]
+        }
+      ],
+      "total_duration": 255,
+      "carbon_emissions": {
+        "this_flight": 727000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -10
+      },
+      "price": 1443,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRFNE5Ua2FDd2lZNXdnUUFob0RWVk5FT0J4d21PY0kiLFtbIlNNRiIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMTg1OSJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 14:19"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 20:59"
+          },
+          "duration": 280,
+          "airplane": "Airbus A321",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 3168",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 784 kg"
+          ]
+        }
+      ],
+      "total_duration": 280,
+      "carbon_emissions": {
+        "this_flight": 784000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -3
+      },
+      "price": 1575,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRNeE5qZ2FDd2ltemdrUUFob0RWVk5FT0J4d3BzNEoiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMzE2OCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sacramento International Airport",
+            "id": "SMF",
+            "time": "2027-04-04 07:01"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 13:15"
+          },
+          "duration": 254,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2370",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 581 kg"
+          ]
+        }
+      ],
+      "total_duration": 254,
+      "carbon_emissions": {
+        "this_flight": 581000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -28
+      },
+      "price": 1657,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJek56QWFDd2lXamdvUUFob0RWVk5FT0J4d2xvNEsiLFtbIlNNRiIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjM3MCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 10:29"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 16:59"
+          },
+          "duration": 270,
+          "airplane": "Airbus A321",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 985",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 784 kg"
+          ]
+        }
+      ],
+      "total_duration": 270,
+      "carbon_emissions": {
+        "this_flight": 784000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -3
+      },
+      "price": 2041,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZCUVRrNE5Sb0xDTEM2REJBQ0dnTlZVMFE0SEhDd3Vndz0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiOTg1Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 12:15"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 18:54"
+          },
+          "duration": 279,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "First Class",
+          "flight_number": "AA 1670",
+          "extensions": [
+            "Standard recliner seat",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "Stream media to your device",
+            "Carbon emissions estimate: 714 kg"
+          ]
+        }
+      ],
+      "total_duration": 279,
+      "carbon_emissions": {
+        "this_flight": 714000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -11
+      },
+      "price": 2041,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pCUVRFMk56QWFDd2l3dWd3UUFob0RWVk5FT0J4d3NMb00iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIkFBIiwiMTY3MCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 15:15"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 21:48"
+          },
+          "duration": 273,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1600",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 273,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 2047,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRFMk1EQWFDd2lXdnd3UUFob0RWVk5FT0J4d2xyOE0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMTYwMCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 13:50"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 20:20"
+          },
+          "duration": 270,
+          "airplane": "Boeing 757",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 1592",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 797 kg"
+          ]
+        }
+      ],
+      "total_duration": 270,
+      "carbon_emissions": {
+        "this_flight": 797000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -1
+      },
+      "price": 2900,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRFMU9USWFDd2pJMlJFUUFob0RWVk5FT0J4d3lOa1IiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMTU5MiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Sacramento International Airport",
+            "id": "SMF",
+            "time": "2027-04-04 10:45"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 17:01"
+          },
+          "duration": 256,
+          "airplane": "Airbus A320",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2652",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 745 kg"
+          ]
+        }
+      ],
+      "total_duration": 256,
+      "carbon_emissions": {
+        "this_flight": 746000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -7
+      },
+      "price": 3067,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJMk5USWFDd2p1MnhJUUFob0RWVk5FT0J4dzd0c1MiLFtbIlNNRiIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjY1MiJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 12:15"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 18:45"
+          },
+          "duration": 270,
+          "airplane": "Boeing 757",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 602",
+          "extensions": [
+            "Standard recliner seat",
+            "Wi-Fi for a fee",
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 797 kg"
+          ]
+        }
+      ],
+      "total_duration": 270,
+      "carbon_emissions": {
+        "this_flight": 797000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -1
+      },
+      "price": 3208,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1ZWUVRZd01ob0xDT0RKRXhBQ0dnTlZVMFE0SEhEZ3lSTT0iLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiNjAyIl1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 08:10"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 14:44"
+          },
+          "duration": 274,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2650",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 274,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 3893,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJMk5UQWFDd2orNEJjUUFob0RWVk5FT0J4dy91QVgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjY1MCJdXV0="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "San Francisco International Airport",
+            "id": "SFO",
+            "time": "2027-04-04 10:30"
+          },
+          "arrival_airport": {
+            "name": "Chicago O'Hare International Airport",
+            "id": "ORD",
+            "time": "2027-04-04 17:04"
+          },
+          "duration": 274,
+          "airplane": "Airbus A321neo",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "First Class",
+          "flight_number": "UA 2827",
+          "extensions": [
+            "Standard recliner seat",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 587 kg"
+          ]
+        }
+      ],
+      "total_duration": 274,
+      "carbon_emissions": {
+        "this_flight": 587000,
+        "typical_for_this_route": 806000,
+        "difference_percent": -27
+      },
+      "price": 3893,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+      "extensions": [
+        "1 checked bag included"
+      ],
+      "booking_token": "WyJDalJJZDNkaFJqSkxlVlpUUlRSQlRVOUlZVUZDUnkwdExTMHRMUzB0TFhaM2Ftd3hPVUZCUVVGQlIzTk1TbHBCU21GSWFHTkJFZ1pWUVRJNE1qY2FDd2orNEJjUUFob0RWVk5FT0J4dy91QVgiLFtbIlNGTyIsIjIwMjctMDQtMDQiLCJPUkQiLG51bGwsIlVBIiwiMjgyNyJdXV0="
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 1171,
+    "price_level": "typical",
+    "typical_price_range": [
+      770,
+      1200
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "SFO",
+            "name": "San Francisco International Airport"
+          },
+          "city": "San Francisco",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhLXJKshv7iRU8OcvmRyc3ZHyoSy8ZfBGcntDNb8iTixSq8i7XIcn9tZMPIcM6-rm7kKcu2VQS3BKoYw",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcxCKTUaj5vz8PrFeUUBVCm8J3fXiMRJpnz4UfNsPeLOkP1EZK9sez1dEX--y-VLxpPAaVB5zo1hzXliHeLl3l0VFwrWrVz7UCQpkzCY"
+        },
+        {
+          "airport": {
+            "id": "OAK",
+            "name": "Oakland San Francisco Bay Airport"
+          },
+          "city": "Oakland",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV2Bb7WL6M85lvFSy_stt7U62uJvzYE1ZfaHnG7uDU0iaoJkXYRg6Ol5cJPNAnsNN-TZkzUabm_olJpQ",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2j1_Hx2juzwv1lWZpWIKgSQdJgGmw2mhoLCU_-CquZQJtiascbZBC5KcipHoqmEdQPm2MFNhdu5eB6QwuJ_SOebLqhVt9woPlBYofwug"
+        },
+        {
+          "airport": {
+            "id": "SMF",
+            "name": "Sacramento International Airport"
+          },
+          "city": "Sacramento",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUaWHSK03CmfyZwBJnlhi7ml86p_6YCjPrzAuX1m6-mbmNVNJhGnua4O7q2OfON11TpJYySejuz5eyyQ",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSS6eHUQSOzs_BUz4m8219zcUB2Z41zVaqDZEZtUa3O05EcL5i9fvxNax9p9dvnldCZUd3qk-0VjZp9iI7bPSXvvtZK0ukNmm6MpoUdwbs"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "ORD",
+            "name": "Chicago O'Hare International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        },
+        {
+          "airport": {
+            "id": "MDW",
+            "name": "Chicago Midway International Airport"
+          },
+          "city": "Chicago",
+          "country": "United States",
+          "country_code": "US",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDuw95ynLqGCkZRzt9XuWXGBs8qWhw_1UZkMrCRAQp3rojEZBpwitHM8GAMBXgKhSKFgJZcXZ3qmYs2g",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0CK6-eZWtnTJdtBk0BnPl1NeBcRul1YiurNp0AEgxFjNRleXR3vb2VV6vc5Uk51C0AhYN6AZAQKz6FJ-NQfbjVf8HQQ96ZH3WYIS-Rw0"
+        }
+      ]
+    }
+  ]
+}
