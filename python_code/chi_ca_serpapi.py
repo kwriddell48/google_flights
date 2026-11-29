@@ -26,6 +26,7 @@ OUTBOUND_MAX_ARRIVAL = time(13, 0)    # arrive California before 1:00 PM
 RETURN_MIN_DEPARTURE = time(14, 0)    # leave California at/after 2:00 PM
 
 DEFAULT_SAVE_DIR = Path(__file__).resolve().parent.parent / "json_output"
+LOWEST_TRIP_FILENAME = "chi_ca_lowest_trip.json"
 
 
 def require_api_key() -> str:
@@ -343,10 +344,152 @@ def load_from_cache(save_dir: Path) -> Tuple[Dict[str, List[Dict[str, Any]]], Li
     return outbound, extract_options(return_data)
 
 
+def lowest_trip_path(save_dir: Path) -> Path:
+    return save_dir / LOWEST_TRIP_FILENAME
+
+
+def flight_snapshot(option: Dict[str, Any]) -> Dict[str, Any]:
+    """Compact flight details for the saved lowest-trip record."""
+    segments = []
+    for segment in option.get("flights") or []:
+        dep = segment.get("departure_airport", {})
+        arr = segment.get("arrival_airport", {})
+        segments.append(
+            {
+                "airline": segment.get("airline"),
+                "flight_number": segment.get("flight_number"),
+                "travel_class": segment.get("travel_class"),
+                "duration": segment.get("duration"),
+                "departure_airport": {
+                    "id": dep.get("id"),
+                    "time": dep.get("time"),
+                },
+                "arrival_airport": {
+                    "id": arr.get("id"),
+                    "time": arr.get("time"),
+                },
+            }
+        )
+    return {
+        "price": option.get("price"),
+        "total_duration": option.get("total_duration"),
+        "flights": segments,
+    }
+
+
+def build_trip_record(
+    outbound: Dict[str, Any],
+    returning: Dict[str, Any],
+    adults: int,
+    queried_at: str,
+) -> Optional[Dict[str, Any]]:
+    outbound_price = outbound.get("price")
+    return_price = returning.get("price")
+    if not isinstance(outbound_price, (int, float)) or not isinstance(return_price, (int, float)):
+        return None
+    per_person = outbound_price + return_price
+    return {
+        "queried_at": queried_at,
+        "adults": adults,
+        "outbound": flight_snapshot(outbound),
+        "return": flight_snapshot(returning),
+        "per_person_total": per_person,
+        "party_total": per_person * adults,
+    }
+
+
+def load_lowest_trip(save_dir: Path) -> Optional[Dict[str, Any]]:
+    path = lowest_trip_path(save_dir)
+    if not path.exists():
+        return None
+    try:
+        return load_response(path)
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"Warning: could not read {path}: {exc}", file=sys.stderr)
+        return None
+
+
+def save_lowest_trip(save_dir: Path, record: Dict[str, Any]) -> None:
+    path = lowest_trip_path(save_dir)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as file:
+        json.dump(record, file, indent=2)
+    print(f"Saved new lowest trip record to {path}")
+
+
+def print_saved_leg(label: str, option: Dict[str, Any], adults: int) -> None:
+    print(style_line(f"{label}:", True))
+    print_flight_option(1, option, adults=adults, highlight=True)
+
+
+def compare_and_maybe_save_lowest(
+    current: Dict[str, Any],
+    save_dir: Path,
+) -> None:
+    print("\n=== Lowest trip tracker ===")
+    previous = load_lowest_trip(save_dir)
+    current_total = current["party_total"]
+    adults = current["adults"]
+
+    if previous is None:
+        print(
+            f"No prior lowest trip on file. "
+            f"Saving current total {format_money(current_total)} "
+            f"(queried {current['queried_at']})."
+        )
+        save_lowest_trip(save_dir, current)
+        return
+
+    previous_total = previous.get("party_total")
+    previous_at = previous.get("queried_at", "unknown")
+    if not isinstance(previous_total, (int, float)):
+        print("Prior lowest-trip file is missing party_total; saving current run.")
+        save_lowest_trip(save_dir, current)
+        return
+
+    difference = current_total - previous_total
+    print(
+        f"Prior lowest total: {format_money(previous_total)} "
+        f"for {previous.get('adults', '?')} adult(s) "
+        f"(queried {previous_at})"
+    )
+    print(
+        f"Current total:      {format_money(current_total)} "
+        f"for {adults} adult(s) "
+        f"(queried {current['queried_at']})"
+    )
+
+    if difference < 0:
+        print(
+            style_line(
+                f"New low by {format_money(abs(difference))} - updating saved lowest trip.",
+                True,
+            )
+        )
+        save_lowest_trip(save_dir, current)
+    elif difference > 0:
+        print(
+            f"Current is {format_money(difference)} higher than the saved low - "
+            "keeping the prior lowest trip."
+        )
+        print_saved_leg("Saved lowest outbound", previous.get("outbound") or {}, previous.get("adults") or adults)
+        print_saved_leg("Saved lowest return", previous.get("return") or {}, previous.get("adults") or adults)
+        print(
+            style_line(
+                f"Saved lowest round-trip total: {format_money(previous_total)} "
+                f"(queried {previous_at})",
+                True,
+            )
+        )
+    else:
+        print("Current total matches the saved lowest trip - keeping existing record.")
+
+
 def print_best_trip_summary(
     best_outbound: List[Dict[str, Any]],
     best_return: List[Dict[str, Any]],
     adults: int,
+    save_dir: Path,
 ) -> None:
     print("\n=== Best trip summary ===")
     print(
@@ -373,21 +516,20 @@ def print_best_trip_summary(
         print("Cannot compute round-trip total without both best legs.")
         return
 
-    outbound_price = outbound.get("price")
-    return_price = returning.get("price")
-    if not isinstance(outbound_price, (int, float)) or not isinstance(return_price, (int, float)):
+    queried_at = datetime.now().astimezone().strftime("%Y-%m-%d %H:%M:%S %Z")
+    record = build_trip_record(outbound, returning, adults, queried_at)
+    if record is None:
         print("Cannot compute round-trip total: missing numeric prices.")
         return
 
-    per_person = outbound_price + return_price
-    party_total = per_person * adults
     print(
         style_line(
-            f"Round-trip total: {format_money(per_person)} per person | "
-            f"{format_money(party_total)} for {adults} adult(s)",
+            f"Round-trip total: {format_money(record['per_person_total'])} per person | "
+            f"{format_money(record['party_total'])} for {adults} adult(s)",
             True,
         )
     )
+    compare_and_maybe_save_lowest(record, save_dir)
 
 
 def analyze_and_print(
@@ -395,6 +537,7 @@ def analyze_and_print(
     return_options: List[Dict[str, Any]],
     max_results: int,
     adults: int,
+    save_dir: Path,
 ) -> None:
     print("Chicago (ORD/MDW) <-> California (SFO/OAK/SMF)")
     print(
@@ -441,7 +584,7 @@ def analyze_and_print(
         adults=adults,
         highlight_options=best_return,
     )
-    print_best_trip_summary(best_outbound, best_return, adults)
+    print_best_trip_summary(best_outbound, best_return, adults, save_dir)
 
 
 def parse_args() -> argparse.Namespace:
@@ -486,7 +629,13 @@ def main() -> None:
         outbound_by_date = fetch_outbound_live(api_key, args.adults, save_dir)
         return_options = fetch_return_live(api_key, args.adults, save_dir)
 
-    analyze_and_print(outbound_by_date, return_options, args.max_results, args.adults)
+    analyze_and_print(
+        outbound_by_date,
+        return_options,
+        args.max_results,
+        args.adults,
+        save_dir,
+    )
 
 
 if __name__ == "__main__":

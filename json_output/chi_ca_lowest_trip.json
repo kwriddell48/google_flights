@@ -1,0 +1,46 @@
+{
+  "queried_at": "2026-11-29 10:26:32 Central Standard Time",
+  "adults": 2,
+  "outbound": {
+    "price": 1131,
+    "total_duration": 291,
+    "flights": [
+      {
+        "airline": "United",
+        "flight_number": "UA 2145",
+        "travel_class": "First Class",
+        "duration": 291,
+        "departure_airport": {
+          "id": "ORD",
+          "time": "2027-03-30 09:02"
+        },
+        "arrival_airport": {
+          "id": "SMF",
+          "time": "2027-03-30 11:53"
+        }
+      }
+    ]
+  },
+  "return": {
+    "price": 1171,
+    "total_duration": 243,
+    "flights": [
+      {
+        "airline": "United",
+        "flight_number": "UA 445",
+        "travel_class": "First Class",
+        "duration": 243,
+        "departure_airport": {
+          "id": "SMF",
+          "time": "2027-04-04 23:49"
+        },
+        "arrival_airport": {
+          "id": "ORD",
+          "time": "2027-04-05 05:52"
+        }
+      }
+    ]
+  },
+  "per_person_total": 2302,
+  "party_total": 4604
+}
