@@ -24,6 +24,7 @@ RETURN_DATE = "2027-04-04"
 OUTBOUND_MIN_DEPARTURE = time(7, 0)   # leave Chicago at/after 7:00 AM
 OUTBOUND_MAX_ARRIVAL = time(13, 0)    # arrive California before 1:00 PM
 RETURN_MIN_DEPARTURE = time(14, 0)    # leave California at/after 2:00 PM
+RETURN_MAX_ARRIVAL = time(23, 0)      # arrive Chicago no later than 11:00 PM
 
 DEFAULT_SAVE_DIR = Path(__file__).resolve().parent.parent / "json_output"
 LOWEST_TRIP_FILENAME = "chi_ca_lowest_trip.json"
@@ -47,11 +48,11 @@ def format_money(amount: Any, currency: str = "$") -> str:
 
 
 def format_price_with_total(amount: Any, adults: int, currency: str = "$") -> str:
-    """Show per-ticket price with party total in parentheses."""
-    per_ticket = format_money(amount, currency)
+    """API price is already the party total; show per-person in parentheses."""
+    total = format_money(amount, currency)
     if isinstance(amount, (int, float)) and adults > 0:
-        return f"{per_ticket} ({format_money(amount * adults, currency)} total)"
-    return per_ticket
+        return f"{total} total ({format_money(amount / adults, currency)} each)"
+    return total
 
 
 def format_minutes(total_minutes: Any) -> str:
@@ -177,9 +178,16 @@ def is_eligible_outbound(option: Dict[str, Any]) -> bool:
 
 def is_eligible_return(option: Dict[str, Any]) -> bool:
     departure = parse_segment_datetime(option, "departure_airport")
-    if departure is None:
+    arrival = parse_segment_datetime(option, "arrival_airport")
+    if departure is None or arrival is None:
         return False
-    return departure.time() >= RETURN_MIN_DEPARTURE
+    # Same calendar day and no later than 11:00 PM (exclude overnight arrivals).
+    same_day = arrival.date() == departure.date()
+    return (
+        departure.time() >= RETURN_MIN_DEPARTURE
+        and same_day
+        and arrival.time() <= RETURN_MAX_ARRIVAL
+    )
 
 
 def find_cheapest_matching(
@@ -387,14 +395,15 @@ def build_trip_record(
     return_price = returning.get("price")
     if not isinstance(outbound_price, (int, float)) or not isinstance(return_price, (int, float)):
         return None
-    per_person = outbound_price + return_price
+    # API prices are already totals for all adults on each one-way leg.
+    party_total = outbound_price + return_price
     return {
         "queried_at": queried_at,
         "adults": adults,
         "outbound": flight_snapshot(outbound),
         "return": flight_snapshot(returning),
-        "per_person_total": per_person,
-        "party_total": per_person * adults,
+        "per_person_total": party_total / adults,
+        "party_total": party_total,
     }
 
 
@@ -494,7 +503,7 @@ def print_best_trip_summary(
     print("\n=== Best trip summary ===")
     print(
         "Best outbound: leave at/after 7:00 AM, arrive before 1:00 PM (cheapest). "
-        "Best return: leave at/after 2:00 PM (cheapest)."
+        "Best return: leave at/after 2:00 PM, arrive by 11:00 PM (cheapest)."
     )
 
     outbound = min(best_outbound, key=option_sort_key) if best_outbound else None
@@ -524,8 +533,8 @@ def print_best_trip_summary(
 
     print(
         style_line(
-            f"Round-trip total: {format_money(record['per_person_total'])} per person | "
-            f"{format_money(record['party_total'])} for {adults} adult(s)",
+            f"Round-trip total: {format_money(record['party_total'])} for {adults} adult(s) | "
+            f"{format_money(record['per_person_total'])} each",
             True,
         )
     )
@@ -542,7 +551,7 @@ def analyze_and_print(
     print("Chicago (ORD/MDW) <-> California (SFO/OAK/SMF)")
     print(
         f"First class, nonstop, {adults} adult(s). "
-        "Prices are per ticket; parentheses show total for all adults."
+        "Listed prices are party totals from Google Flights; parentheses show per person."
     )
     print(
         "Outbound and return CA airports can differ "
@@ -550,7 +559,8 @@ def analyze_and_print(
     )
     print(
         "Highlight (bold red): cheapest outbound leaving at/after 7:00 AM and "
-        "arriving before 1:00 PM; cheapest return leaving at/after 2:00 PM."
+        "arriving before 1:00 PM; cheapest return leaving at/after 2:00 PM "
+        "and arriving by 11:00 PM."
     )
 
     all_outbound: List[Dict[str, Any]] = []

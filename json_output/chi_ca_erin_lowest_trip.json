@@ -1,0 +1,46 @@
+{
+  "queried_at": "2026-11-29 11:08:53 Central Standard Time",
+  "adults": 4,
+  "outbound": {
+    "price": 810,
+    "total_duration": 305,
+    "flights": [
+      {
+        "airline": "United",
+        "flight_number": "UA 1116",
+        "travel_class": "Economy",
+        "duration": 305,
+        "departure_airport": {
+          "id": "ORD",
+          "time": "2027-03-27 07:20"
+        },
+        "arrival_airport": {
+          "id": "SFO",
+          "time": "2027-03-27 10:25"
+        }
+      }
+    ]
+  },
+  "return": {
+    "price": 954,
+    "total_duration": 267,
+    "flights": [
+      {
+        "airline": "United",
+        "flight_number": "UA 1482",
+        "travel_class": "Economy",
+        "duration": 267,
+        "departure_airport": {
+          "id": "SFO",
+          "time": "2027-04-04 16:55"
+        },
+        "arrival_airport": {
+          "id": "ORD",
+          "time": "2027-04-04 23:22"
+        }
+      }
+    ]
+  },
+  "per_person_total": 441.0,
+  "party_total": 1764
+}
